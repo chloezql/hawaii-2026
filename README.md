@@ -34,3 +34,7 @@
 ## 11/26 晚餐计划调整
 
 Han no Daidokoro 暂移至 12/23 18:30 的 Kakaʻako／Ward Village 店（1108 Auahi St #150），尚未订位；门店、常规营业及订位入口已按[餐厅官网](https://hannodaidokoro.com/)核对。12/25 晚餐餐厅待选：ROKC 今年圣诞营业尚未核实，[2025/12/24 Aloha Street 报道](https://www.aloha-street.com/article/2025/12/423130/)的 12/25 休业信息仅适用于当年，不能据此确认 2026 休业。福缘保留为备选，其圣诞营业及订位也未确认。13:00 银座梅林已订午餐保留。
+
+## 11/30 早餐与轻食
+
+12/24 Island Vintage 早餐按用户已订信息记录，具体订位时刻与门店待补；不沿用旧的早餐时间预算作为预约时刻。早餐后拟在 Iyasume Beach Walk 买两个饭团，09:55 前到 Ross 集合。饭团保冷携带、优先入园前食用；[PCC 官方外食规则](https://www.polynesia.com/faq/park-rules)允许无需加热、冷藏或温控的自用食物，需要温控的饭团如需留到园内食用须先向园方确认。
