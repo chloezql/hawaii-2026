@@ -5,38 +5,39 @@ window.TRIP = {
   updated: '2026-11-30',
   flights: [
     {date:'2026-12-23',name:'飞往欧胡',airline:'Alaska Airlines',confirmed:true,cabin:'经济舱',from:'SFO',to:'HNL',depart:'07:20',arrive:'11:10',depZone:'旧金山 PST',arrZone:'檀香山 HST',scheduleSource:'https://public.alaskacargo.com/getmedia/e35baf10-59a4-4cd6-90a0-eda1ce157f62/cargoschedule-202612-all#page=10',note:'按 12/23 航线与 07:20 起飞时间匹配 AS811；11:10 计划抵达，飞行 5 小时 50 分。到达时刻来自 Alaska 官方 12 月时刻表（11/10 版本），以航司后续更新为准。航班号尚未与完整订单核对；行李额度按订单确认。'},
-    {date:'2026-12-28',name:'欧胡 → 大岛',airline:'Alaska Airlines',confirmed:true,cabin:'经济舱',from:'HNL',to:'ITO',depart:'09:31',arrive:null,depZone:'檀香山 HST',arrZone:'Hilo HST',note:'已预订经济舱，09:31 从 HNL 起飞。航班号、到达时间、航站楼与行李额度待补充。先在 HNL 还车，到 ITO 后另取租车，并与观星团集合安排衔接。'},
+    {date:'2026-12-28',name:'欧胡 → 大岛',airline:'Alaska Airlines',confirmed:true,cabin:'经济舱',from:'HNL',to:'ITO',depart:'09:31',arrive:null,depZone:'檀香山 HST',arrZone:'Hilo HST',note:'已预订经济舱，09:31 从 HNL 起飞。航班号、到达时间、航站楼与行李额度待补充。欧胡租车计划于 12/27 晚归还，28 日从酒店打车去 HNL；到 ITO 后另取租车，并与观星团集合安排衔接。'},
     {date:'2027-01-01',name:'回到旧金山',airline:'Alaska Airlines',confirmed:true,cabin:'经济舱',from:'KOA',to:'SFO',depart:'16:53',arrive:null,depZone:'Kona HST',arrZone:'旧金山 PST',note:'已预订经济舱。航班号、到达时间、航站楼与行李额度待补充。暂按 14:00 左右还车，再接驳去航站楼。'}
   ],
   hotels: [
-    {id:'halepuna',name:'Halepuna Waikiki by Halekulani',confirmed:true,area:'Waikiki · 欧胡',in:'2026-12-23',out:'2026-12-28',nights:5,checkin:'15:00',checkout:'12:00',address:'2233 Helumoa Road, Honolulu, HI 96815',phone:'+1 808-921-7272',query:'Halepuna Waikiki by Halekulani 2233 Helumoa Road Honolulu HI 96815',note:'本次预订注明无度假村费。若入住当天 21:00 后抵达，须直接联系酒店，以免预订被取消。27 日停车安排待确认。'},
+    {id:'halepuna',name:'Halepuna Waikiki by Halekulani',confirmed:true,area:'Waikiki · 欧胡',in:'2026-12-23',out:'2026-12-28',nights:5,checkin:'15:00',checkout:'12:00',address:'2233 Helumoa Road, Honolulu, HI 96815',phone:'+1 808-921-7272',query:'Halepuna Waikiki by Halekulani 2233 Helumoa Road Honolulu HI 96815',note:'本次预订注明无度假村费。若入住当天 21:00 后抵达，须直接联系酒店，以免预订被取消。欧胡租车计划于 27 日晚归还，不安排酒店过夜停车。'},
     {id:'hilo-hawaiian',name:'Hilo Hawaiian Hotel',confirmed:true,area:'Hilo · 大岛东岸',in:'2026-12-28',out:'2026-12-30',nights:2,checkin:'15:00',checkout:'12:00',query:'Hilo Hawaiian Hotel Trademark Collection by Wyndham Hilo Hawaii',note:'预订注明免费自行停车和免费 Wi-Fi。房型、取消条款和行李寄存安排待补充；观星团能否到这家酒店接送、具体集合地点与时间须向团方确认。'},
     {id:'kona',name:'Kona Coast Resort',confirmed:true,area:'Keauhou · 大岛西岸',in:'2026-12-30',out:'2027-01-01',nights:2,checkin:'16:00',checkout:'10:00',room:'One bedroom Villa Honu（一卧室别墅）',address:'78-6842 Alii Drive, Kailua-Kona, HI 96740',phone:'+1 808-324-1721',official:'https://www.shellvacationsclub.com/club/resorts/kona_coast/index.page',query:'Kona Coast Resort 78-6842 Alii Drive Kailua-Kona HI 96740',note:'预订注明免费自行停车和免费 Wi-Fi。1/1 须在 10:00 前退房；取消条款与具体入住手续待补充。酒店地址与电话已按官网核对。'}
   ],
   rentals: [
-    {title:'欧胡 · 短租一段',start:'12/27 上午 · 取车地点待定',end:'12/28 早上 · HNL 还车',note:'植物园 → 古兰尼 → 北岸；23–26 日不连续租车。是否按一天计费，以实际取还时间与订单为准。'},
+    {title:'欧胡 · SIXT 单日自驾（暂定）',start:'12/27 约 07:30 · 优先 Waikiki 店，门店待定',end:'12/27 晚餐后 · 目标 21:00 左右还车',note:'尚未预订。暂按 Waikiki 店同店取还规划；2490 Kalakaua Ave 的 ʻAlohilani 店支持 24 小时还车，车与钥匙交酒店 valet，说明结束租约。具体时刻和门店以最终订单为准。'},
     {title:'大岛 · 东进西出',start:'12/28 · ITO 机场取车',end:'1/1 约 14:00 · KOA 机场还车',note:'预订时选异地还车。30 日带行李从 Hilo 向西岸移动，骑马场的具体位置和行车时间待核对。'}
   ],
   days: [
     {
-      date:'2026-12-23',area:'欧胡',region:'oahu',title:'落地，切换海岛时间',english:'Hello, island time.',intro:'11:10 计划抵达，银座梅林已订 13:00。15 点后入住休息，晚餐暂定 Han no Daidokoro Kakaʻako 店。',hotel:'halepuna',bookingLabel:'午餐',transport:'HNL 到酒店及晚餐往返打车 · Waikiki 步行；落地后均为夏威夷时间',route:['SFO','HNL','Halepuna 寄存','银座梅林','Waikiki','Halepuna 入住','Han no Daidokoro Kakaʻako'],tags:['抵达日','海边散步'],
-      meals:{breakfast:'出发前或机上安排',lunch:'已订 13:00 银座梅林 · 炸猪排午餐',dinner:'目标 18:30 Han no Daidokoro Kakaʻako／Ward Village 店 · 待订'},
-      todo:['将公开时刻表匹配的 AS811 与完整订单核对，确认行李额度','确认 Halepuna 提前寄存行李，补充房型与取消条款','查看 12/23 Han no Daidokoro Kakaʻako 店 18:30 左右的两人订位'],
+      date:'2026-12-23',area:'欧胡',region:'oahu',title:'落地，切换海岛时间',english:'Hello, island time.',intro:'11:10 计划抵达，13:00 银座梅林已订。入住后去 Ala Moana 逛街、补给，晚餐吃附近的 TOTOYA。',hotel:'halepuna',bookingLabel:'午餐',transport:'HNL → 酒店、Ala Moana 往返打车 · Waikiki 步行；落地后均为夏威夷时间',route:['SFO','HNL','Halepuna 寄存','银座梅林','Halepuna 入住','Ala Moana','TOTOYA','Foodland'],tags:['抵达日','购物补给'],
+      meals:{breakfast:'出发前或机上安排',lunch:'已订 13:00 银座梅林 · 炸猪排午餐',dinner:'目标 17:30–18:30 TOTOYA Piikoi 店 · 现场排位'},todo:['将公开时刻表匹配的 AS811 与完整订单核对，确认行李额度','确认 Halepuna 提前寄存行李，补充房型与取消条款'],
       events:[
         {time:'07:20 PST',type:'交通',title:'飞往檀香山 · 11:10 HST 抵达',text:'07:20 旧金山时间出发，11:10 夏威夷时间计划抵达。飞行 5 小时 50 分，夏威夷比旧金山慢 2 小时。',flight:0,notes:['起飞时间来自订单；到达时间来自按日期、航线和起飞时间匹配的 AS811 官方时刻表。','下面按正常抵达安排，交通与等候时间是规划预留。若延误影响 13:00 午餐，及时联系餐厅调整预约，下午散步可以缩短。']},
         {time:'11:10–12:00',type:'交通',title:'下机、取行李，走到乘车点',text:'预留约 50 分钟办理抵达后的事项，目标 12 点左右出发去酒店。',place:'Daniel K Inouye International Airport Honolulu',notes:['这是下机、行李提取和找车的时间预算，实际按当天情况调整。','SFO → HNL 为美国国内航班；当天不取租车。']},
         {time:'12:00–12:45',type:'交通',title:'打车到 Halepuna，先寄存行李',text:'从 HNL 直接去 Halepuna Waikiki by Halekulani，预留约 45 分钟乘车及寄存。',place:'Halepuna Waikiki by Halekulani 2233 Helumoa Road Honolulu HI 96815',notes:['45 分钟是交通与办理寄存的合计预算，车程随路况变化。','提前向酒店确认行李寄存；不要把中午到店当成已获准提前入住。','目标 12:45 左右寄存完毕，再步行去餐厅；若预计赶不上 13:00，提前联系餐厅调整预约。']},
         {time:'13:00',type:'餐饮',title:'银座梅林 · Ginza Bairin 午餐',text:'12/23 13:00（夏威夷时间）猪排午餐座位已订。寄存行李后步行到 255 Beach Walk 用餐。',confirmed:true,place:'Ginza Bairin 255 Beach Walk Honolulu HI 96815',notes:['按目前已订的 13:00 安排，目标提前约 10 分钟到店；抵达时间为我们的预留。','若航班或取行李延误，预计无法准时到店时，使用自己的 Yelp 预约页面或联系餐厅修改、取消。','迟到保留时长与取消条款以预约说明为准，不能把午餐最后入座时间当成可迟到期限。']},
         {time:'约 14:00',type:'散步',title:'Waikiki 海边，轻松走一会儿',text:'午饭后在酒店附近和海边随意走走，15 点回酒店。',place:'Waikiki Beach Honolulu',notes:['这段作为可压缩的缓冲。午饭较晚或累了，就先回酒店休息。']},
-        {time:'15:00 后',type:'住宿',title:'Halepuna 入住，洗澡休息',text:'12/23–12/28 五晚已预订。15:00 后办理入住，下午留给休息。',hotel:'halepuna',place:'Halepuna Waikiki by Halekulani 2233 Helumoa Road Honolulu HI 96815',notes:['入住时间为夏威夷当地时间，提前入住取决于酒店当天房态。','本次预订注明无度假村费；房型与取消条款待补充。','若行程变化至 21:00 后才抵达，须直接联系酒店。']},
-        {time:'约 18:30',type:'餐饮',title:'Han no Daidokoro · Kakaʻako 店',text:'晚餐暂定在 Ward Village 的 Kakaʻako 店吃烤肉，地址 1108 Auahi St #150。18:30 是目标时间，目前未订位。',place:'Han no Daidokoro Kakaako 1108 Auahi St #150 Honolulu HI 96814',notes:['从 Halepuna 打车往返；目标 18:00 左右出发，半小时是交通与提前到店的规划预留，按路况调整。','订位选择 Kakaʻako／1108 Auahi St 这家店。实时余位尚未确认，查看 OpenTable 或致电 (808) 517-3229。','官网常规周日到周四晚餐 17:00–21:30，最后入座 20:30；12/23 实际场次以订位页面为准。','13:00 午餐已订猪排，下午充分休息；晚上按胃口单点宫崎牛、Washu 牛，搭配蔬菜，不必为了套餐吃太撑。']}
+        {time:'15:00 后',type:'住宿',title:'Halepuna 入住，洗澡休息',text:'12/23–12/28 五晚已预订。15:00 后办理入住，稍作休息再去 Ala Moana。',hotel:'halepuna',place:'Halepuna Waikiki by Halekulani 2233 Helumoa Road Honolulu HI 96815',notes:['入住时间为夏威夷当地时间，提前入住取决于酒店当天房态。','本次预订注明无度假村费；房型与取消条款待补充。','若行程变化至 21:00 后才抵达，须直接联系酒店。']},
+        {time:'约 16:00',type:'购物',title:'Ala Moana，逛街和采购',text:'下午打车去 Ala Moana Center，按体力逛一会儿；晚饭在附近解决，回程前买好水、水果和小吃。',place:'Ala Moana Center Honolulu',notes:['购物时间可随抵达、午餐和入住进度缩短，不用把第一天排满。']},
+        {time:'目标 17:30–18:30',type:'餐饮',title:'TOTOYA · Piikoi 店',text:'去 Ala Moana 附近的 Piikoi 店吃晚饭，地址 436 Piikoi St B。此店只接 walk-in，按现场排位。',place:'TOTOYA 436 Piikoi St B Honolulu HI 96814',notes:['官网常规晚餐 17:00–20:30；目标时间不是已订座位，临时调整以店方公告为准。']},
+        {time:'回酒店前',type:'购物',title:'Foodland，买水、水果和小吃',text:'在 Ala Moana Ewa Wing 一楼的 Foodland Farms 补给，再打车带回酒店。',place:'Foodland Farms Ala Moana 1450 Ala Moana Blvd Honolulu HI 96814',notes:['采购放在回程前，优先买饮用水、方便吃的水果、零食和随身小点心。','官方常规营业 06:00–22:00，临时调整以店方公告为准。']}
       ]
     },
     {
       date:'2026-12-24',area:'欧胡',region:'oahu',title:'把一整天交给波利尼西亚',english:'Stories of the Pacific.',intro:'先吃已订的 Island Vintage 早餐，再买两个饭团。09:55 前在 Ross 集合，10:05 坐已订大巴去 PCC，16:30 吃晚餐。',hotel:'halepuna',bookingLabel:'早餐、PCC 及接送',transport:'已订 Motor Coach 往返 · Ross / Seaside Avenue · 09:55 前到场，10:05 发车；均为夏威夷时间',route:['Island Vintage 早餐','买两个饭团','Ross 集合','PCC 文化村','Hale Ohana 晚餐','HĀ 大秀','Waikiki'],tags:['文化体验','接送已订'],
-      meals:{breakfast:'已订 Island Vintage 早餐 · 具体时间与门店待补',lunch:'早餐后买两个饭团作轻食，保冷携带、入园前吃；园内按需要另购简餐',dinner:'已订 16:30 Aliʻi Lūʻau · Hale Ohana'},todo:['补充 Island Vintage 早餐的具体订位时间和门店','如需将饭团留到园内吃，先向 PCC 确认外食温控要求','保存电子票，核对 HĀ 大秀票券上的场次与具体座位','上车时向司机确认晚间返程集合点与发车时间'],
+      meals:{breakfast:'已订 Island Vintage 早餐 · Cafe / Wine Bar 均可，时刻待补',lunch:'早餐后买两个饭团作轻食，保冷携带、入园前吃；园内按需要另购简餐',dinner:'已订 16:30 Aliʻi Lūʻau · Hale Ohana'},todo:['补充 Island Vintage 早餐订位时刻，预留买饭团和步行到 Ross 的时间','如需将饭团留到园内吃，先向 PCC 确认外食温控要求','保存电子票，核对 HĀ 大秀票券上的场次与具体座位','上车时向司机确认晚间返程集合点与发车时间'],
       events:[
-        {time:'早餐 · 订位时刻待补',type:'餐饮',title:'Island Vintage 早餐',text:'12/24 早上吃 Island Vintage，按你已确认订好的早餐安排；具体门店和订位时间待补充。',confirmed:true,notes:['建议给早餐后买饭团和步行到 Ross 留出余量，目标约 09:00 前吃完；这是规划目标，不是已确认订位时间。','具体店名确认后再补地图，避免混淆 Coffee 与 Wine Bar。','16:30 已有 PCC 晚餐，午间用两个饭团轻轻垫一下即可。']},
+        {time:'早餐 · 订位时刻待补',type:'餐饮',title:'Island Vintage 早餐',text:'12/24 早上吃 Island Vintage；Cafe 或 Wine Bar 都可以，按已订早餐安排，具体时刻待补。',confirmed:true,notes:['建议给早餐后买饭团和步行到 Ross 留出余量，目标约 09:00 前吃完；这是规划目标，不是已确认订位时间。','16:30 已有 PCC 晚餐，午间用两个饭团轻轻垫一下即可。']},
         {time:'早餐后',type:'餐饮',title:'买两个饭团，放进随身包',text:'计划在 Iyasume 的 Waikiki Beach Walk 店买两个饭团，两个人先各吃一个，饿了再补其他简餐。',place:'Musubi Cafe Iyasume 227 Lewers St Honolulu HI 96815',notes:['这是建议购买门店，未下单；按实际早餐地点核对路线，09:55 前必须到 Ross 集合。','饭团用小保冷袋加冰袋装好，优先在 PCC 入园前吃，不在普通背包内放到下午。','PCC 官网允许自带无需加热、冷藏或温控的食物，入园时须告知工作人员；需要温控的食物是否可例外携带，要先向 PCC 确认。','若计划把饭团留到园内当午餐，先致电 PCC (808) 293-3333 核实；未确认时保留园内另购简餐的安排。']},
         {time:'09:55 前',type:'交通',title:'Ross 店旁集合 · Seaside Avenue',text:'在 ROSS Dress for Less Waikiki 附近、Seaside Avenue 一侧的人行道等车，至少提前 10 分钟到场。',place:'ROSS Dress for Less 333 Seaside Avenue Honolulu HI 96815',notes:['集合点与提前到场要求来自已付款的接送凭证。','不是在 Halepuna 酒店门口接客；按 Seaside Avenue 一侧的人行道找车。','准备好电子票，上车时确认当晚回程的集合地点和发车时间。']},
         {time:'10:05',type:'交通',title:'乘 PCC Motor Coach 出发',text:'两位成人的 Motor Coach 往返接送已付款，Ross 站 10:05 发车。',confirmed:true,notes:['已订标准往返接送，不含 Circle Island 环岛观光。','10:05 为凭证列明的发车时间，全部使用夏威夷当地时间。','下车后按司机指示报到；大巴实际到达时间随路况变化。']},
@@ -47,46 +48,50 @@ window.TRIP = {
       ]
     },
     {
-      date:'2026-12-25',area:'欧胡',region:'oahu',title:'海上观鲸，沿岸兜风',english:'A Christmas by the sea.',intro:'吃好早餐再出海。午间用饭团轻轻垫一下，下午坐蓝线看海岸；晚餐餐厅待选，ROKC 的圣诞营业待核实，福缘保留为备选。',hotel:'halepuna',transport:'观鲸接送／打车 · Trolley',route:['Waikiki','观鲸码头','蓝线环线','圣诞晚餐','Hilton'],tags:['海岛圣诞','观鲸','蓝线环游'],
-      meals:{breakfast:'酒店或附近 · 鸡蛋、吐司／三明治',lunch:'两个人先买两个饭团，饿了再补',dinner:'目标 17:30 圣诞晚餐 · 餐厅待选，ROKC 营业待核实，福缘备选'},todo:['确认 10:00 观鲸场次、码头与接送','核对蓝线圣诞班表及候车地点','核实 ROKC 2026/12/25 是否营业，并确定圣诞晚餐餐厅与订位','核对 12/25 Hilton 是否燃放烟花'],
+      date:'2026-12-25',area:'欧胡',region:'oahu',title:'海上观鲸，沿岸兜风',english:'A Christmas by the sea.',intro:'吃好早餐再出海。午间用饭团轻轻垫一下，下午坐蓝线看海岸；圣诞晚餐餐厅待选。',hotel:'halepuna',transport:'观鲸接送／打车 · Trolley',route:['Waikiki','观鲸码头','蓝线环线','圣诞晚餐','Hilton'],tags:['海岛圣诞','观鲸','蓝线环游'],
+      meals:{breakfast:'酒店或附近 · 鸡蛋、吐司／三明治',lunch:'两个人先买两个饭团，饿了再补',dinner:'目标 17:30 圣诞晚餐 · 餐厅待选，福缘备选'},todo:['确认 10:00 观鲸场次、码头与接送','核对蓝线圣诞班表及候车地点','确定圣诞晚餐餐厅，核实 12/25 营业及订位','核对 12/25 Hilton 是否燃放烟花'],
       events:[
         {time:'早餐',type:'餐饮',title:'先吃一顿扎实的早餐',text:'鸡蛋、吐司或三明治。今天午饭较轻，早餐不用省。',notes:['在酒店或附近解决，给前往码头留好时间。']},
         {time:'10:00–11:30',type:'体验',title:'出海，寻找鲸鱼',text:'目标为纯观鲸船团，具体运营商和集合码头待定。',notes:['时段为计划，未订船团。','是否含接送、准确报到时间和天气取消政策，订前一起确认。']},
         {time:'中午',type:'餐饮',title:'两个饭团，轻轻垫一下',text:'不安排正式午餐。两人先买两个饭团，饿了再补。',notes:['饭团在上 Trolley 前吃完。','晚餐以 17:30 左右为目标，午间按胃口安排即可。']},
         {time:'约 13:00 · 2 小时车程预算',type:'体验',title:'Ocean View 蓝线，坐一圈',text:'沿东南海岸看风景，以坐完整个 loop 为主，不专门进 Sea Life Park。',place:'Waikiki Shopping Plaza Royal Hawaiian Avenue',notes:['圣诞当天是否运行与发车时间待确认。','规划从 Waikiki Shopping Plaza 的 Royal Hawaiian Avenue 一侧上车，具体候车点按运营方指示。','建议提前约 20 分钟到始发站候车。两小时是车程预算，排队候车另外留余量。','坐完回酒店休息；若班表不合适，就在 Waikiki 放松。']},
-        {time:'约 17:30',type:'餐饮',title:'圣诞晚餐 · 餐厅待选',text:'25 日晚餐尚未订位。ROKC Hawaii 的圣诞营业待核实，福缘保留为备选；确认餐厅后再补地图。',notes:['ROKC 位于 280 Beach Walk, Suite 106。2025/12/24 的 Aloha Street 报道写明当年 12/25 和 12/31 休业；截至 11/26 未查到 2026/12/25 的明确公告，不能用去年消息直接确认今年关门。','可通过餐厅 Instagram @rokchawaii 询问今年 12/25 是否营业；常规营业时间不等于圣诞确认。','福缘备选：致电 (808) 973-0168 核对圣诞营业和订位，目前也未确认。','饭后是否去看烟花按实际结束时间与燃放公告决定。']},
+        {time:'约 17:30',type:'餐饮',title:'圣诞晚餐 · 餐厅待选',text:'25 日晚餐尚未订位，福缘保留为备选；确认餐厅后再补地图。ROKC 已安排在 26 日晚。',notes:['福缘备选：致电 (808) 973-0168 核对圣诞营业和订位，目前未确认。','饭后是否去看烟花按实际结束时间与燃放公告决定。']},
         {time:'19:45 · 待核实',type:'散步',title:'如果有烟花，就去海边',text:'Hilton 烟花作为可选安排，须先确认当天是否燃放。',place:'Hilton Hawaiian Village Waikiki',optional:true,notes:['不把常规周五烟花时间视为圣诞当天的保证。','未燃放或太累时，直接在附近散步、回酒店。']}
       ]
     },
     {
-      date:'2026-12-26',area:'欧胡',region:'oahu',title:'市集早餐，山顶看海',english:'A little climb, a big blue.',intro:'KCC 吃早餐、买水果，回酒店放好东西，11 点再去爬钻石山。',hotel:'halepuna',transport:'打车为主',route:['KCC','酒店放东西','钻石山','Ala Moana'],tags:['周六市集','钻石山','购物'],
-      meals:{breakfast:'KCC 市集 · 熟食、水果、咖啡',lunch:'下山后简餐，不订卡时间的午餐',dinner:'Katsumidori Sushi Tokyo'},todo:['核对 KCC 圣诞周末的开放安排','预约钻石山 11:00 入园时段','核对 Katsumidori 营业及订位方式'],
+      date:'2026-12-26',area:'欧胡',region:'oahu',title:'市集早餐，山顶看海',english:'A little climb, a big blue.',intro:'KCC 边逛边吃，直接去钻石山，11 点入园。下山吃 Han no，下午留在 Waikiki 看海、逛街，晚上去 ROKC。',hotel:'halepuna',transport:'打车为主',route:['KCC','钻石山','Han no Waikiki','Waikiki 海滩','附近逛街','ROKC'],tags:['市集早餐','钻石山','Waikiki 休闲'],
+      meals:{breakfast:'KCC 市集 · 熟食、水果、咖啡',lunch:'目标 13:30 Han no Daidokoro Waikiki · 待订位',dinner:'目标 20:00 ROKC Hawaii · 现场排位'},todo:['确认 KCC 圣诞周末开放安排','预约钻石山 11:00 入园时段','查看 Han no Daidokoro Waikiki 13:30 左右的订位','临近出行复核 ROKC 营业及 walk-in 政策'],
       events:[
-        {time:'08:00–09:00',type:'餐饮',title:'KCC Farmers’ Market',text:'边逛边吃早餐，买些水果和咖啡。结束后先回酒店放东西。',place:'KCC Farmers Market Honolulu',notes:['此处为目标到访时间，实际市集开放情况须确认。','水果与采购品先放回酒店，不带着去爬山。']},
-        {time:'11:00–13:00',type:'徒步',title:'钻石山 · Diamond Head',text:'保留已经讨论好的 11 点时段。登高看海，按体力慢慢走。',place:'Diamond Head State Monument Hawaii',notes:['入园时段和门票未确认，须提前核对预约要求。','带水、防晒和适合步行的鞋；中午按天气与体感决定节奏。']},
-        {time:'下山后',type:'休息',title:'午饭、洗澡，回酒店歇一歇',text:'午餐选简餐，不安排需要赶最后点餐时间的正式餐厅。',notes:['下午购物前留出恢复时间。']},
-        {time:'约 15:00',type:'购物',title:'Ala Moana，随意逛逛',text:'把下午留给购物，走累了就坐下来。',place:'Ala Moana Center Honolulu',notes:['节日营业时间待核对。']},
-        {time:'晚餐',type:'餐饮',title:'Katsumidori Sushi Tokyo',text:'握寿司组合，再加当天喜欢的单贯。',place:'Katsumidori Sushi Tokyo Honolulu',notes:['具体用餐时间与订位待确认。']}
+        {time:'08:00–09:30',type:'餐饮',title:'KCC Farmers’ Market',text:'边逛边吃早餐，尝熟食、水果和咖啡。逛完直接去钻石山，不回酒店放东西。',place:'KCC Farmers Market Honolulu',notes:['官网常规周六 07:30–11:00，圣诞周末临时安排再核对。','水果和点心现场吃为主，随身只带爬山用的小包、水和防晒。','市集后在附近歇一会儿，按预约时间前往钻石山入口。']},
+        {time:'目标 11:00–13:00',type:'徒步',title:'钻石山 · Diamond Head',text:'目标预约 11:00 入园，预留约两小时慢慢爬山、看海和下山。',place:'Diamond Head State Monument Hawaii',notes:['门票和时段尚未预订；非夏威夷居民须预约，官方提前 30 天开放。','下山后直接打车去 Han no Waikiki，午餐前预留交通时间。']},
+        {time:'目标 13:30',type:'餐饮',title:'Han no Daidokoro · Waikiki 午餐',text:'下山后直接去 Waikiki 店吃日式烤肉，地址 2380 Kuhio Ave #104。13:30 为目标，尚未订位。',place:'Han no Daidokoro Waikiki 2380 Kuhio Ave #104 Honolulu HI 96815',notes:['官网常规午餐 12:00–15:00，最后入座 14:30；优先查看 13:30 左右的座位。','若最终入园时段或餐厅余位不同，再协调爬山与午饭。']},
+        {time:'下午',type:'休闲',title:'Waikiki 海滩休闲 + 附近逛街',text:'下午留在 Waikiki：海滩坐坐、沿海散步，逛附近商店，想喝咖啡就停下来。',place:'Waikiki Beach Honolulu',notes:['不再往返 Ala Moana；按爬山后的体力调整。','需要洗澡或换衣服时可顺路回酒店，不设固定酒店休息时段。']},
+        {time:'目标 20:00',type:'餐饮',title:'ROKC Hawaii，晚饭和一杯酒',text:'晚上在 Beach Walk 吃拉面、小食，喝一杯鸡尾酒。按目前公开资料为 walk-in only，现场排位。',place:'ROKC Hawaii 280 Beach Walk Suite 106 Honolulu HI 96815',notes:['2026 年店主采访与后续到店介绍均写不接受预约；临近出行再看店方最新政策。','公开常规营业资料列 17:00–23:00；20:00 是目标到店时间，留出排队余量。']}
       ]
     },
     {
-      date:'2026-12-27',area:'欧胡',region:'oahu',title:'开进山谷，再沿海向北',english:'The scenic way around.',intro:'今天开始短租车。古兰尼中午档是路线的锚点，北岸按剩余时间安排。',hotel:'halepuna',transport:'全天自驾 · 今天取车',route:['取车','植物园','烤鸡','古兰尼','北岸','Waikiki'],tags:['自驾日','古兰尼','北岸'],
-      meals:{breakfast:'取车前简单吃',lunch:'Yummy Huli Huli Chicken · 半鸡 + 蒜香虾饭',dinner:'回 Waikiki 简餐，可考虑银座梅林'},todo:['确定租车公司、取车点及酒店停车','优先确认古兰尼 12:30 左右场次与项目','核对植物园及烤鸡摊营业安排'],
+      date:'2026-12-27',area:'欧胡',region:'oahu',title:'开进山谷，再沿海向北',english:'The scenic way around.',intro:'暂定 SIXT 当天取还。上午植物园，中午烤鸡和古兰尼，下午沿海去北岸，晚餐回 Waikiki，之后还车。',hotel:'halepuna',transport:'全天自驾 · SIXT 暂定 · 12/27 晚归还',route:['SIXT 取车','植物园','Yummy 烤鸡','古兰尼','Sunset Beach','Laniakea Beach','Haleʻiwa','Waikiki 晚饭','还车'],tags:['自驾日','古兰尼','北岸'],
+      meals:{breakfast:'取车前简单吃',lunch:'Yummy Huli Huli Chicken · 半鸡 + 蒜香虾饭',dinner:'约 19:30–20:30 回 Waikiki 简餐，之后还车'},todo:['预订 SIXT 单日租车，确定取还门店与夜间还车时刻','优先确认古兰尼 12:30 左右场次、项目与提前报到时间','按古兰尼最终结束时间调整北岸停留，目标 17:00 前后到 Matsumoto'],
       events:[
-        {time:'早上',type:'交通',title:'取车，开启一天自驾',text:'今天取车，明天早上到 HNL 还车；取车地点待定。',notes:['确认取车点开放时间、停车和实际计费时长。','只租这一段，23–26 日不连续承担停车费。']},
-        {time:'09:00–10:00',type:'自然',title:'Hoʻomaluhia 植物园',text:'先看山谷和绿意，按古兰尼的最终场次调整停留。',place:'Hoomaluhia Botanical Garden Kaneohe',notes:['到访时段为规划，开放与节日安排待确认。']},
-        {time:'约 11:00',type:'餐饮',title:'Yummy Huli Huli Chicken',text:'半鸡套餐加蒜香虾饭，两个人分着吃。',place:'Yummy Huli Huli Chicken Kaneohe',notes:['摊位位置、营业时间与当天出摊情况待核对。','若等餐影响古兰尼报到，改为附近快餐。']},
-        {time:'目标 12:30–14:30',type:'体验',title:'古兰尼 · UTV / Ride-Along',text:'中午档优先；具体项目、场次与报到时间待预订确认。',place:'Kualoa Ranch Oahu Hawaii',notes:['这是全天路线最需要优先确认的一项。','若只能订更晚场次，减少北岸停靠，不压缩报到时间。','驾驶资格、乘员要求和取消政策按所选项目确认。']},
-        {time:'下午 → 傍晚',type:'散步',title:'沿海到北岸，逛 Haleʻiwa',text:'看海岸风景、在小镇短停，停靠多少由当天节奏决定。',place:'Haleiwa Oahu Hawaii',notes:['不为打卡塞满北岸景点。','约 19 点回 Waikiki 为目标，实际看路况。']},
-        {time:'约 19:00 后',type:'餐饮',title:'回 Waikiki，轻松吃晚饭',text:'选附近简餐，银座梅林可以作为候选。',place:'Ginza Bairin Waikiki',notes:['回程时间不确定，不订不可取消的固定时间套餐。']}
+        {time:'目标 07:30',type:'交通',title:'SIXT 取车 · 暂定',text:'暂按 Waikiki 店同店取还规划，早上取车、当天晚餐后归还，尚未预订。门店未最终确定。',place:'SIXT Waikiki Alohilani Resort 2490 Kalakaua Ave Honolulu HI 96815',notes:['优先考虑 ʻAlohilani Resort 的 Waikiki 店，柜台常规 06:30–14:00，支持 24 小时还车。','门店、车型、时刻和费用按最终订单确认。']},
+        {time:'09:00–10:00',type:'自然',title:'Hoʻomaluhia 植物园',text:'先看山谷和绿意，按古兰尼的最终场次调整停留。',place:'Hoomaluhia Botanical Garden Kaneohe',notes:['到访时段为规划，开放与临时安排待核对。']},
+        {time:'约 11:00',type:'餐饮',title:'Yummy Huli Huli Chicken',text:'古兰尼附近吃烤鸡午餐，半鸡套餐加蒜香虾饭，两个人分着吃。',place:'Yummy Huli Huli Chicken 49-132 Kamehameha Hwy Kaneohe HI 96744',notes:['官网常规每日 10:00–17:00；临时安排以店方公告为准。','先吃午饭，再按所订项目要求提前到古兰尼报到。']},
+        {time:'目标 12:30–14:30',type:'体验',title:'古兰尼 · UTV / Ride-Along',text:'中午档优先；具体项目、场次与提前报到时间待预订确认。',place:'Kualoa Ranch Oahu Hawaii',notes:['北岸时间以约 14:30 结束为规划前提，不能当成已确认场次。','如果结束更晚，先取消 Shark’s Cove、缩短海滩停留，给 Haleʻiwa 和刨冰留时间。']},
+        {time:'约 15:30 · 短停',type:'自然',title:'Sunset Beach，下午看海',text:'从古兰尼沿东岸向北，先到 Sunset Beach 看海、短暂停留。',place:'Sunset Beach Oahu Hawaii',notes:['古兰尼结束后先预留约一小时车程，实际随路况调整。','这次不等日落，把后面的时间留给 Laniakea 和 Haleʻiwa 小镇。']},
+        {time:'顺路 · 可选 10–15 分钟',type:'自然',title:'Shark’s Cove，岸上看礁石海湾',text:'Sunset Beach 与 Laniakea 之间的礁石海湾，作为顺路可选短停。',place:'Sharks Cove Pupukea Oahu Hawaii',notes:['属于 Pūpūkea 海洋保护区，夏季以浮潜出名；名字不代表这里特别多鲨鱼。','州政府提醒冬季各处连潮池都可能有危险浪流；12 月只安排岸上看看，不下水或走入潮池。','时间紧或停车不方便就跳过，优先保留想去的海滩和小镇。'],optional:true},
+        {time:'约 16:15–16:45',type:'自然',title:'Laniakea Beach，看海、留意海龟',text:'沿海继续往 Haleʻiwa 方向，在 Laniakea Beach 短停；海龟是否出现随缘。',place:'Laniakea Beach Oahu Hawaii',notes:['按现场围绳与志愿者指示留出距离。','停留按停车和路况调整，优先争取 17:00 前后到小镇。']},
+        {time:'目标 17:00–18:00',type:'散步',title:'Haleʻiwa 小镇 + Matsumoto 刨冰',text:'先吃 Matsumoto Shave Ice，再逛小镇和喜欢的商店。',place:'Matsumoto Shave Ice Haleiwa Oahu Hawaii',notes:['官网常规 10:00–18:00，12/27 是周日；目标 17:00 前后到店，给排队留余量。','各商店关门时间不同；若古兰尼场次较晚，减少前面的海滩停留。','北岸交通可能拖慢回程，晚饭时间留弹性。']},
+        {time:'约 19:30–20:30',type:'餐饮',title:'回 Waikiki，轻松吃晚饭',text:'返程后在 Waikiki 吃附近简餐，晚饭后加油、还车。',notes:['时间为回程预算，按北岸路况调整，先不订卡得很紧的固定时间晚餐。']},
+        {time:'目标 21:00 左右',type:'交通',title:'晚餐后还车，再回酒店',text:'当天归还租车，不留到 28 日早上。暂按 SIXT Waikiki 店夜间还车安排，具体时刻和门店以订单为准。',place:'SIXT Waikiki Alohilani Resort 2490 Kalakaua Ave Honolulu HI 96815',notes:['若最终选择此店：车辆和钥匙交 ʻAlohilani 酒店 valet，并说明 closing out the rental contract；SIXT 官方列明可在柜台下班后归还。','按订单燃油要求加油，保存交车记录；还车后步行或打车回 Halepuna。','次日退房后打车去 HNL，不再安排机场还欧胡租车。']}
       ]
     },
     {
-      date:'2026-12-28',area:'Hilo',region:'hilo',title:'换一座岛，去云海上等日落',english:'From ocean blue to starlight.',intro:'上午飞到大岛东岸，下午交给观星团。接送或集合地点待团方确认。',hotel:'hilo-hawaiian',checkout:'halepuna',transport:'HNL 还车 · ITO 取车 · 团车',route:['HNL','ITO','Hilo Hawaiian Hotel','Suisan','观星团'],tags:['岛间飞行','日落观星'],
-      meals:{breakfast:'退房前或机场简餐',lunch:'Suisan · poke',dinner:'视观星团是否含餐安排'},todo:['补充岛间航班号、到达时间与行李额度，核对早上还车衔接','确定 ITO 取车、KOA 异地还车订单','补充 Hilo Hawaiian Hotel 房型、取消条款与行李寄存安排','向观星团确认 Hilo Hawaiian Hotel 的接送或集合地点、时间、含餐及结束时间'],
+      date:'2026-12-28',area:'Hilo',region:'hilo',title:'换一座岛，去云海上等日落',english:'From ocean blue to starlight.',intro:'上午飞到大岛东岸，下午交给观星团。接送或集合地点待团方确认。',hotel:'hilo-hawaiian',checkout:'halepuna',transport:'打车去 HNL · ITO 取车 · 团车',route:['HNL','ITO','Hilo Hawaiian Hotel','Suisan','观星团'],tags:['岛间飞行','日落观星'],
+      meals:{breakfast:'退房前或机场简餐',lunch:'Suisan · poke',dinner:'视观星团是否含餐安排'},todo:['补充岛间航班号、到达时间与行李额度，核对酒店到机场的交通','确定 ITO 取车、KOA 异地还车订单','补充 Hilo Hawaiian Hotel 房型、取消条款与行李寄存安排','向观星团确认 Hilo Hawaiian Hotel 的接送或集合地点、时间、含餐及结束时间'],
       events:[
-        {time:'早上',type:'交通',title:'退房，去 HNL 还车',text:'带齐行李，先还租车，再前往航站楼。',place:'Daniel K Inouye International Airport Honolulu',notes:['须按租车接驳、航空公司要求和最终航班倒推酒店出发时间。']},
-        {time:'09:31 起飞',type:'交通',title:'欧胡 → Hilo',text:'Alaska Airlines 经济舱已预订。09:31 从 HNL 起飞，两端均使用夏威夷当地时间。',flight:1,notes:['航班号、到达时间、航站楼与行李额度待补充。','按 09:31 起飞时间核对酒店退房、HNL 还车与接驳安排，并向观星团确认集合衔接。']},
+        {time:'早上',type:'交通',title:'退房，打车去 HNL',text:'欧胡租车计划在 27 日晚归还。带齐行李，从 Halepuna 打车去机场。',place:'Daniel K Inouye International Airport Honolulu',notes:['按 09:31 起飞、航空公司办理手续要求与早间路况倒推酒店出发时间。']},
+        {time:'09:31 起飞',type:'交通',title:'欧胡 → Hilo',text:'Alaska Airlines 经济舱已预订。09:31 从 HNL 起飞，两端均使用夏威夷当地时间。',flight:1,notes:['航班号、到达时间、航站楼与行李额度待补充。','按 09:31 起飞时间核对酒店退房、打车到 HNL 的安排，并向观星团确认集合衔接。']},
         {time:'抵达后',type:'住宿',title:'ITO 取车，前往酒店',text:'Hilo Hawaiian Hotel 已预订，12/28–12/30，共 2 晚。提前抵达时的行李寄存安排待向酒店确认。',hotel:'hilo-hawaiian',place:'Hilo Hawaiian Hotel Trademark Collection by Wyndham Hilo Hawaii',notes:['岛上用车从 ITO 取、KOA 还，预订时选择异地还车。','入住及退房时间均为夏威夷当地时间。预订注明免费自行停车和免费 Wi-Fi。','酒店房型、取消条款和观星团接送或集合地点待补充或确认。']},
         {time:'午餐',type:'餐饮',title:'Suisan，来一碗 poke',text:'先吃午饭，再按团方确认的地点和时间集合。',place:'Suisan Fish Market Hilo',notes:['核对当天营业和团方集合时间，若冲突就改简餐。']},
         {time:'下午 → 晚间 · 接送时间待定',type:'体验',title:'云海、日落，然后满天星星',text:'计划参加观星团。能否到 Hilo Hawaiian Hotel 接送、具体集合地点与时间须由团方确认。路线与观景地点以所选团为准。',notes:['具体运营商、接送或集合时间、结束时间与是否含晚餐都未确定。','按团方确认的地点集合，不自行开租车追赶团车。','装备、海拔与参加要求按团方说明核对。']}

@@ -31,10 +31,10 @@
 
 将本仓库的 `main` 分支根目录设为 GitHub Pages 发布来源即可。所有本地资源使用相对路径，支持 `/hawaii-2026/` 项目路径。仓库中不包含需要提交的构建产物。
 
-## 11/26 晚餐计划调整
+## 11/30 欧胡行程调整
 
-Han no Daidokoro 暂移至 12/23 18:30 的 Kakaʻako／Ward Village 店（1108 Auahi St #150），尚未订位；门店、常规营业及订位入口已按[餐厅官网](https://hannodaidokoro.com/)核对。12/25 晚餐餐厅待选：ROKC 今年圣诞营业尚未核实，[2025/12/24 Aloha Street 报道](https://www.aloha-street.com/article/2025/12/423130/)的 12/25 休业信息仅适用于当年，不能据此确认 2026 休业。福缘保留为备选，其圣诞营业及订位也未确认。13:00 银座梅林已订午餐保留。
+12/23 午后 Ala Moana，晚餐 TOTOYA Piikoi，回程前 Foodland 买水、水果和小吃；13:00 银座梅林已订午餐保留。12/24 已订 Island Vintage 早餐，Cafe / Wine Bar 均可，时刻待补；早餐后买两个饭团，09:55 前到 Ross 集合，外食携带按 [PCC 规则](https://www.polynesia.com/faq/park-rules)核对。
 
-## 11/30 早餐与轻食
+12/26 KCC 后直接去钻石山，目标 11:00 入园、13:30 Han no Waikiki 午餐（待订），下午 Waikiki 海滩和附近逛街，晚间 ROKC 现场排位。门店及营业信息参考 [Han no 官网](https://hannodaidokoro.com/)、[TOTOYA 门店页](https://www.totoyahawaii.com/locations.html)、[Foodland 官网](https://foodland.com/stores/foodland-farms-ala-moana-honolulu)与 [ROKC 店主采访](https://alohastatedaily.com/2026/01/02/popular-new-york-city-cocktail-bar-is-open-in-honolulu/)，临近出行再复核。12/25 圣诞晚餐仍待选。
 
-12/24 Island Vintage 早餐按用户已订信息记录，具体订位时刻与门店待补；不沿用旧的早餐时间预算作为预约时刻。早餐后拟在 Iyasume Beach Walk 买两个饭团，09:55 前到 Ross 集合。饭团保冷携带、优先入园前食用；[PCC 官方外食规则](https://www.polynesia.com/faq/park-rules)允许无需加热、冷藏或温控的自用食物，需要温控的饭团如需留到园内食用须先向园方确认。
+12/27 SIXT 当天取还暂定，优先 Waikiki 店，尚未预订，门店未最终确定。[SIXT Waikiki 官方页](https://www.sixt.com/car-rental/usa/honolulu/waikiki/)列明 ʻAlohilani 店柜台 06:30–14:00、24 小时还车，车与钥匙交酒店 valet。北岸按 Sunset Beach → 可选 Shark’s Cove → Laniakea → Haleʻiwa / Matsumoto 顺路安排；古兰尼约 14:30 结束只是待订场次的规划前提。[Matsumoto 官网](https://matsumotoshaveice.com/)常规 18:00 关门，因此 Sunset Beach 不等日落。Shark’s Cove 冬季不安排下水，参照 [州政府 Pūpūkea 说明](https://dlnr.hawaii.gov/dar/marine-managed-areas/hawaii-marine-life-conservation-districts/oahu-pupukea/)。12/28 去 HNL 改为酒店打车，不再归还欧胡租车。
