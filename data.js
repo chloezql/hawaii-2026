@@ -1,4 +1,4 @@
-/* 行程来源：2026/11/16 完整排班表；航班、酒店和 PCC 依据预订截图更新，12/23 午餐依据用户订位确认、12/26 钻石山依据购物车明细及付款收据更新。
+/* 行程来源：2026/11/16 完整排班表；航班、酒店和 PCC 依据预订截图更新，12/23 午餐依据用户订位确认、12/26 钻石山依据购物车明细及付款收据、12/27 古兰尼依据正式票券更新。
    仅 confirmed 标记的项目已预订。补充的公开航班时刻注明来源，与订单确认信息区分。
    公开数据不包含姓名、订单号、预订确认号或原始截图。 */
 window.TRIP = {
@@ -71,14 +71,14 @@ window.TRIP = {
       ]
     },
     {
-      date:'2026-12-27',area:'欧胡',region:'oahu',title:'开进山谷，再沿海向北',english:'The scenic way around.',intro:'09:00–10:30 植物园，11:00 烤鸡，11:45 前签到，目标 12:30–14:30 UTV Ride-Along。下午沿海去北岸，晚餐回 Waikiki，之后还车。',hotel:'halepuna',transport:'全天自驾 · SIXT 暂定 · 12/27 晚归还',route:['SIXT 取车','植物园','Yummy 烤鸡','古兰尼','Sunset Beach','Laniakea Beach','Haleʻiwa','Waikiki 晚饭','还车'],tags:['自驾日','古兰尼','北岸'],
-      meals:{breakfast:'取车前简单吃',lunch:'11:00 Yummy Huli Huli Chicken · 半鸡 + 蒜香虾饭',dinner:'约 19:30–20:30 回 Waikiki 简餐，之后还车'},todo:['预订 SIXT 单日租车，确定取还门店与夜间还车时刻','完成 12/27 两位成人的 12:30 UTV Ride-Along 预订，确认票券与签到要求','按当天路况调整海滩停留，目标 16:45 左右到 Haleʻiwa，先吃 Matsumoto 再逛街'],
+      date:'2026-12-27',area:'欧胡',region:'oahu',title:'开进山谷，再沿海向北',english:'The scenic way around.',intro:'09:00–10:30 植物园，11:00 烤鸡，11:45 前签到，12:30 UTV Ride-Along 已订，预计 14:30 结束。下午沿海去北岸，晚餐回 Waikiki，之后还车。',hotel:'halepuna',bookingLabel:'古兰尼 Ride-Along',transport:'全天自驾 · SIXT 暂定 · 12/27 晚归还',route:['SIXT 取车','植物园','Yummy 烤鸡','古兰尼','Sunset Beach','Laniakea Beach','Haleʻiwa','Waikiki 晚饭','还车'],tags:['自驾日','古兰尼','北岸'],
+      meals:{breakfast:'取车前简单吃',lunch:'11:00 Yummy Huli Huli Chicken · 半鸡 + 蒜香虾饭',dinner:'约 19:30–20:30 回 Waikiki 简餐，之后还车'},todo:['预订 SIXT 单日租车，确定取还门店与夜间还车时刻','保存古兰尼电子票，带与预订姓名一致的照片证件，11:45 前到 Ticket Office 签到','按当天路况调整海滩停留，目标 16:45 左右到 Haleʻiwa，先吃 Matsumoto 再逛街'],
       events:[
         {time:'目标 07:30',type:'交通',title:'SIXT 取车 · 暂定',text:'暂按 Waikiki 店同店取还规划，早上取车、当天晚餐后归还，尚未预订。门店未最终确定。',place:'SIXT Waikiki Alohilani Resort 2490 Kalakaua Ave Honolulu HI 96815',notes:['优先考虑 ʻAlohilani Resort 的 Waikiki 店，柜台常规 06:30–14:00，支持 24 小时还车。','门店、车型、时刻和费用按最终订单确认。','古兰尼沿海到 Haleʻiwa，路况正常约一小时；Sunset Beach、Laniakea 为沿途停靠，游玩与停车时间另计。当天交通按导航调整。','上述为规划估算，不是实时导航；目标约 19:00–19:30 回到 Waikiki，遇堵车可能到 20:00。']},
         {time:'09:00–10:30',type:'自然',title:'Hoʻomaluhia 植物园',text:'开园后看山景、散步和拍照，留一个半小时。目标 10:30 离开，接着去吃烤鸡。',place:'Hoomaluhia Botanical Garden Kaneohe',notes:['此为计划停留时段，按当天开放和实际游览进度调整。','园内在指定停车区停车后下车散步，不沿道路临停。']},
         {time:'11:00',type:'餐饮',title:'Yummy Huli Huli Chicken',text:'11 点吃烤鸡午餐，半鸡套餐加蒜香虾饭，两个人分着吃。餐后直接前往古兰尼签到。',place:'Yummy Huli Huli Chicken 49-132 Kamehameha Hwy Kaneohe HI 96744',notes:['官网常规每日 10:00–17:00；临时安排以店方公告为准。','按排队和导航掌握离店时间，11:45 前到 Ticket Office 签到；遇等餐较久可外带。']},
-        {time:'11:45 前',type:'交通',title:'古兰尼 Ticket Office 签到',text:'自行前往的客人须在开场前 45 分钟到 Ticket Office 签到。12:30 场对应 11:45 前签到。',place:'Kualoa Ranch Ticket Office 49-560 Kamehameha Hwy Kaneohe HI 96744',notes:['11:45 是到售票处办理签到的时间；停车、步行需在此前完成，按当天导航倒推午饭离店时间。','预订完成后保存电子票，按确认函准备照片证件并核对最终签到要求。']},
-        {time:'12:30–14:30 · 待预订',type:'体验',title:'古兰尼 · 2 小时 UTV Ride-Along',text:'已选定目标为 12/27 12:30 的两小时 Ride-Along，导游驾驶 UTV，两位成人自行到场、不加 Waikiki 接送。目前尚未收到付款确认。',place:'Kualoa Ranch Oahu Hawaii',notes:['约 14:30 结束后上洗手间、取车，沿海去北岸。','下午各站时间为目标到访时段，不是实时导航结果；按离场与实际路况调整。','如果结束较晚，缩短海滩停留，给 Haleʻiwa 和刨冰留时间。']},
+        {time:'11:45 前',type:'交通',title:'古兰尼 Ticket Office 签到',text:'已订票券明确要求：12/27 最迟 11:45 到 Ticket Office 签到，提前 45 分钟。出示与预订姓名一致的照片证件，领取纸质登车票。',confirmed:true,place:'Kualoa Ranch Ticket Office 49-560 Kamehameha Hwy Kaneohe HI 96744',notes:['11:45 是到售票处办理签到的时间；停车、步行需在此前完成，按当天导航倒推午饭离店时间。','签到后前往指定乘车区，两位参加者都须到齐，并向导游出示纸质登车票。']},
+        {time:'12:30 开始 · 约 14:30 结束',type:'体验',title:'古兰尼 · 2 小时 UTV Ride-Along',text:'12/27 两位成人的 2-Hour UTV Raptor Ride-Along Tour 已预订，12:30 开始，导游驾驶 UTV。预计约 14:30 结束；时间均为夏威夷当地时间。',confirmed:true,place:'Kualoa Ranch Oahu Hawaii',notes:['约 14:30 结束后上洗手间、取车，沿海去北岸。','下午各站时间为目标到访时段，不是实时导航结果；按离场与实际路况调整。','如果结束较晚，缩短海滩停留，给 Haleʻiwa 和刨冰留时间。']},
         {time:'约 15:30–15:50',type:'自然',title:'Sunset Beach，下午看海',text:'沿东岸向北，第一站到 Sunset Beach 看海、看浪，计划停约 20 分钟。',place:'Sunset Beach Oahu Hawaii',notes:['到访时间为规划目标，按路况和停车情况调整。','这次不等日落，把后面的时间留给 Laniakea 和 Haleʻiwa 小镇。']},
         {time:'约 16:00–16:30',type:'自然',title:'Laniakea Beach，看海、留意海龟',text:'沿海继续到 Laniakea Beach，计划停约 20–30 分钟，看海、留意海龟；是否出现随缘。',place:'Laniakea Beach Oahu Hawaii',notes:['按现场围绳与志愿者指示留出距离。','停留按停车和路况调整，优先争取 17:00 前后到小镇。']},
         {time:'目标 16:45–18:00',type:'散步',title:'Haleʻiwa 小镇 + Matsumoto 刨冰',text:'目标 16:45 左右到小镇，先吃 Matsumoto Shave Ice，再逛喜欢的商店，约 18:00 回程。',place:'Matsumoto Shave Ice Haleiwa Oahu Hawaii',notes:['官网常规 10:00–18:00，12/27 是周日；目标 17:00 前后到店，给排队留余量。','各商店关门时间不同；若古兰尼场次较晚，减少前面的海滩停留。','约 18:00 从 Haleʻiwa 出发，经岛中部公路和 H-2 / H-1 回 Waikiki；回程预留 60–90 分钟，堵车可能更久。']},

@@ -37,7 +37,7 @@
 
 12/26 KCC 后直接去钻石山，11:00 入园门票已订、13:30 Han no Waikiki 午餐（待订），下午 Waikiki 海滩和附近逛街，晚间 ROKC 现场排位。门店及营业信息参考 [Han no 官网](https://hannodaidokoro.com/)、[TOTOYA 门店页](https://www.totoyahawaii.com/locations.html)、[Foodland 官网](https://foodland.com/stores/foodland-farms-ala-moana-honolulu)与 [ROKC 店主采访](https://alohastatedaily.com/2026/01/02/popular-new-york-city-cocktail-bar-is-open-in-honolulu/)，临近出行再复核。12/25 圣诞晚餐仍待选。
 
-12/27 SIXT 当天取还暂定，优先 Waikiki 店，尚未预订，门店未最终确定。[SIXT Waikiki 官方页](https://www.sixt.com/car-rental/usa/honolulu/waikiki/)列明 ʻAlohilani 店柜台 06:30–14:00、24 小时还车，车与钥匙交酒店 valet。北岸按 Sunset Beach → Laniakea → Haleʻiwa / Matsumoto 顺路安排；古兰尼约 14:30 结束只是待订场次的规划前提。[Matsumoto 官网](https://matsumotoshaveice.com/)常规 18:00 关门，因此 Sunset Beach 不等日落。Shark’s Cove 已按用户要求移除。撤回未经逐段导航核实的全天总车程，驾驶、停车与游玩时间分别记录；古兰尼沿海到 Haleʻiwa 约一小时，Sunset / Laniakea 是沿途停靠，停留和停车另算，避免分段重复叠加交通缓冲。参考 [Hawaii.com 沿海路线介绍](https://hawaii.com/blog/road-trip-drive-around-oahu-in-a-day)。18:00 从 Haleʻiwa 回程，目标 19:00–19:30 回 Waikiki，堵车可能到 20:00。以上为路线规划估算，不是实时导航。12/28 去 HNL 改为酒店打车，不再归还欧胡租车。
+12/27 SIXT 当天取还暂定，优先 Waikiki 店，尚未预订，门店未最终确定。[SIXT Waikiki 官方页](https://www.sixt.com/car-rental/usa/honolulu/waikiki/)列明 ʻAlohilani 店柜台 06:30–14:00、24 小时还车，车与钥匙交酒店 valet。北岸按 Sunset Beach → Laniakea → Haleʻiwa / Matsumoto 顺路安排；古兰尼 12:30 Ride-Along 已订，约 14:30 为按两小时时长推算的结束时间。[Matsumoto 官网](https://matsumotoshaveice.com/)常规 18:00 关门，因此 Sunset Beach 不等日落。Shark’s Cove 已按用户要求移除。撤回未经逐段导航核实的全天总车程，驾驶、停车与游玩时间分别记录；古兰尼沿海到 Haleʻiwa 约一小时，Sunset / Laniakea 是沿途停靠，停留和停车另算，避免分段重复叠加交通缓冲。参考 [Hawaii.com 沿海路线介绍](https://hawaii.com/blog/road-trip-drive-around-oahu-in-a-day)。18:00 从 Haleʻiwa 回程，目标 19:00–19:30 回 Waikiki，堵车可能到 20:00。以上为路线规划估算，不是实时导航。12/28 去 HNL 改为酒店打车，不再归还欧胡租车。
 
 ## 12/3 钻石山门票确认
 
@@ -45,4 +45,6 @@
 
 ## 12/3 确定 27 日目标时段
 
-用户选定 09:00–10:30 植物园、11:00 Yummy 烤鸡、12:30–14:30 两小时 UTV Ride-Along，预订尚待付款确认。自行前往须提前 45 分钟签到，即 11:45 前到 Ticket Office，依据[古兰尼官方 FAQ](https://www.kualoa.jp/faq?lng=ja-JP)。停车和步行需在签到时间之前完成，午饭离店时间按当天导航倒推。下午目标为约 15:30–15:50 Sunset Beach、16:00–16:30 Laniakea、16:45–18:00 Haleʻiwa / Matsumoto，18:00 回程，19:30 左右 Waikiki 晚饭，21:00 左右还车。所有到访时段均为规划，随实际结束、路况及停车调整；海滩短停，不等日落，优先保留小镇与刨冰时间。
+用户选定 09:00–10:30 植物园、11:00 Yummy 烤鸡；现已按正式票券确认 12/27 两位成人的 12:30 两小时 UTV Ride-Along 预订，预计约 14:30 结束。票券明确要求 11:45 前到 Ticket Office 签到，出示与预订姓名一致的照片证件，并领取纸质登车票；随后两位参加者须到齐并向导游出示登车票。提前 45 分钟的要求亦与[古兰尼官方 FAQ](https://www.kualoa.jp/faq?lng=ja-JP)一致。停车和步行需在签到时间之前完成，午饭离店时间按当天导航倒推。下午目标为约 15:30–15:50 Sunset Beach、16:00–16:30 Laniakea、16:45–18:00 Haleʻiwa / Matsumoto，18:00 回程，19:30 左右 Waikiki 晚饭，21:00 左右还车。所有到访时段均为规划，随实际结束、路况及停车调整；海滩短停，不等日落，优先保留小镇与刨冰时间。
+
+首页、资料页、12/27 当日状态及古兰尼详情均已改为已预订；租车仍暂定。公开仓库仅保留项目、日期、人数、场次和签到流程，不保存原始 PDF、确认编号、预订姓名或付款信息。
