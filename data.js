@@ -1,4 +1,4 @@
-/* 行程来源：2026/11/16 完整排班表；航班、酒店和 PCC 依据预订截图更新，12/23 午餐依据用户订位确认、12/26 钻石山依据购物车明细及付款收据、12/27 古兰尼依据正式票券、欧胡租车依据 Enterprise 预订确认页更新。
+/* 行程来源：2026/11/16 完整排班表；航班、酒店和 PCC 依据预订截图更新，12/23 午餐与 12/26 Han no 午餐依据用户订位确认、12/26 钻石山依据购物车明细及付款收据、12/27 古兰尼依据正式票券、欧胡租车依据 Enterprise 预订确认页更新。
    仅 confirmed 标记的项目已预订。补充的公开航班时刻注明来源，与订单确认信息区分。
    公开数据不包含姓名、订单号、预订确认号或原始截图。 */
 window.TRIP = {
@@ -60,12 +60,12 @@ window.TRIP = {
       ]
     },
     {
-      date:'2026-12-26',area:'欧胡',region:'oahu',title:'市集早餐，山顶看海',english:'A little climb, a big blue.',intro:'KCC 边逛边吃，直接去钻石山，11 点入园已订。下山吃 Han no，下午留在 Waikiki 看海、逛街，晚上去 ROKC。',hotel:'halepuna',bookingLabel:'钻石山门票',transport:'打车为主',route:['KCC','钻石山','Han no Waikiki','Waikiki 海滩','附近逛街','ROKC'],tags:['市集早餐','钻石山','Waikiki 休闲'],
-      meals:{breakfast:'KCC 市集 · 熟食、水果、咖啡',lunch:'目标 13:30 Han no Daidokoro Waikiki · 待订位',dinner:'目标 20:00 ROKC Hawaii · 现场排位'},todo:['确认 KCC 圣诞周末开放安排','查看 Han no Daidokoro Waikiki 13:30 左右的订位','临近出行复核 ROKC 营业及 walk-in 政策'],
+      date:'2026-12-26',area:'欧胡',region:'oahu',title:'市集早餐，山顶看海',english:'A little climb, a big blue.',intro:'KCC 边逛边吃，直接去钻石山，11 点入园已订。13:30 Han no 午餐已订，下山后打车前往，下午留在 Waikiki 看海、逛街，晚上去 ROKC。',hotel:'halepuna',bookingLabel:'钻石山门票、Han no 午餐',transport:'打车为主',route:['KCC','钻石山','Han no Waikiki','Waikiki 海滩','附近逛街','ROKC'],tags:['市集早餐','钻石山','Waikiki 休闲'],
+      meals:{breakfast:'KCC 市集 · 熟食、水果、咖啡',lunch:'已订 13:30 Han no Daidokoro Waikiki · 2 位',dinner:'目标 20:00 ROKC Hawaii · 现场排位'},todo:['确认 KCC 圣诞周末开放安排','临近出行复核 ROKC 营业及 walk-in 政策'],
       events:[
         {time:'08:00–09:30',type:'餐饮',title:'KCC Farmers’ Market',text:'边逛边吃早餐，尝熟食、水果和咖啡。逛完直接去钻石山，不回酒店放东西。',place:'KCC Farmers Market Honolulu',notes:['官网常规周六 07:30–11:00，圣诞周末临时安排再核对。','水果和点心现场吃为主，随身只带爬山用的小包、水和防晒。','市集后在附近歇一会儿，按预约时间前往钻石山入口。']},
-        {time:'11:00 入园',type:'徒步',title:'钻石山 · Diamond Head',text:'12/26 两位成人的 Entry 入园票已付款，预约入园时段 11:00–12:00（夏威夷时间），不含停车。按计划 11 点到场，慢慢爬山、看海和下山。',confirmed:true,place:'Diamond Head State Monument Hawaii',notes:['按官方要求在预约开始后的前 30 分钟内入园，即 11:00–11:30；目标 11:00 到门口核验电子票。','11:00–12:00 为预约入园时段，不是只能停留一小时。我们没有停车预约，不要求 12:00 离场。','爬山和下山预留约两小时，目标约 13:00 结束；这是游玩安排，不是票券规定的离场时刻。','下山后直接打车去 Han no Waikiki，13:30 午餐尚未订位。']},
-        {time:'目标 13:30',type:'餐饮',title:'Han no Daidokoro · Waikiki 午餐',text:'下山后直接去 Waikiki 店吃日式烤肉，地址 2380 Kuhio Ave #104。13:30 为目标，尚未订位。',place:'Han no Daidokoro Waikiki 2380 Kuhio Ave #104 Honolulu HI 96815',notes:['官网常规午餐 12:00–15:00，最后入座 14:30；优先查看 13:30 左右的座位。','若最终入园时段或餐厅余位不同，再协调爬山与午饭。']},
+        {time:'11:00 入园',type:'徒步',title:'钻石山 · Diamond Head',text:'12/26 两位成人的 Entry 入园票已付款，预约入园时段 11:00–12:00（夏威夷时间），不含停车。按计划 11 点到场，慢慢爬山、看海和下山。',confirmed:true,place:'Diamond Head State Monument Hawaii',notes:['按官方要求在预约开始后的前 30 分钟内入园，即 11:00–11:30；目标 11:00 到门口核验电子票。','11:00–12:00 为预约入园时段，不是只能停留一小时。我们没有停车预约，不要求 12:00 离场。','爬山和下山预留约两小时，目标约 13:00 结束；这是游玩安排，不是票券规定的离场时刻。','下山后直接打车去 Han no Waikiki，13:30 两位午餐已订；预留叫车及乘车时间。']},
+        {time:'13:30',type:'餐饮',confirmed:true,title:'Han no Daidokoro · Waikiki 午餐',text:'12/26 13:30（HST）两位午餐已订。下山后直接打车去 Waikiki 店吃日式烤肉，地址 2380 Kuhio Ave #104。',place:'Han no Daidokoro Waikiki 2380 Kuhio Ave #104 Honolulu HI 96815',notes:['预订确认页注明 Saturday, December 26，1:30 PM HST，Party of 2。','午餐前预留叫车和乘车时间；若预计迟到，及时通过自己的预约确认页或联系餐厅处理。']},
         {time:'下午',type:'休闲',title:'Waikiki 海滩休闲 + 附近逛街',text:'下午留在 Waikiki：海滩坐坐、沿海散步，逛附近商店，想喝咖啡就停下来。',place:'Waikiki Beach Honolulu',notes:['不再往返 Ala Moana；按爬山后的体力调整。','需要洗澡或换衣服时可顺路回酒店，不设固定酒店休息时段。']},
         {time:'目标 20:00',type:'餐饮',title:'ROKC Hawaii，晚饭和一杯酒',text:'晚上在 Beach Walk 吃拉面、小食，喝一杯鸡尾酒。按目前公开资料为 walk-in only，现场排位。',place:'ROKC Hawaii 280 Beach Walk Suite 106 Honolulu HI 96815',notes:['2026 年店主采访与后续到店介绍均写不接受预约；临近出行再看店方最新政策。','公开常规营业资料列 17:00–23:00；20:00 是目标到店时间，留出排队余量。']}
       ]

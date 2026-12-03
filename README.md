@@ -35,13 +35,13 @@
 
 12/23 午后 Ala Moana，晚餐 TOTOYA Piikoi，回程前 Foodland 买水、水果和小吃；13:00 银座梅林已订午餐保留。12/24 已订 Island Vintage 早餐，Cafe / Wine Bar 均可，时刻待补；早餐后买两个饭团，09:55 前到 Ross 集合，外食携带按 [PCC 规则](https://www.polynesia.com/faq/park-rules)核对。
 
-12/26 KCC 后直接去钻石山，11:00 入园门票已订、13:30 Han no Waikiki 午餐（待订），下午 Waikiki 海滩和附近逛街，晚间 ROKC 现场排位。门店及营业信息参考 [Han no 官网](https://hannodaidokoro.com/)、[TOTOYA 门店页](https://www.totoyahawaii.com/locations.html)、[Foodland 官网](https://foodland.com/stores/foodland-farms-ala-moana-honolulu)与 [ROKC 店主采访](https://alohastatedaily.com/2026/01/02/popular-new-york-city-cocktail-bar-is-open-in-honolulu/)，临近出行再复核。12/25 圣诞晚餐仍待选。
+12/26 KCC 后直接去钻石山，11:00 入园门票已订、13:30 Han no Waikiki 两位午餐已订，下午 Waikiki 海滩和附近逛街，晚间 ROKC 现场排位。门店及营业信息参考 [Han no 官网](https://hannodaidokoro.com/)、[TOTOYA 门店页](https://www.totoyahawaii.com/locations.html)、[Foodland 官网](https://foodland.com/stores/foodland-farms-ala-moana-honolulu)与 [ROKC 店主采访](https://alohastatedaily.com/2026/01/02/popular-new-york-city-cocktail-bar-is-open-in-honolulu/)，临近出行再复核。12/25 圣诞晚餐仍待选。
 
 12/27 用车已按预订确认页确认为 Enterprise Hyatt Centric，07:30 取、22:00 还；详细更新见下文。北岸按 Sunset Beach → Laniakea → Haleʻiwa / Matsumoto 顺路安排；古兰尼 12:30 Ride-Along 已订，约 14:30 为按两小时时长推算的结束时间。[Matsumoto 官网](https://matsumotoshaveice.com/)常规 18:00 关门，因此 Sunset Beach 不等日落。Shark’s Cove 已按用户要求移除。撤回未经逐段导航核实的全天总车程，驾驶、停车与游玩时间分别记录；古兰尼沿海到 Haleʻiwa 约一小时，Sunset / Laniakea 是沿途停靠，停留和停车另算，避免分段重复叠加交通缓冲。参考 [Hawaii.com 沿海路线介绍](https://hawaii.com/blog/road-trip-drive-around-oahu-in-a-day)。18:00 从 Haleʻiwa 回程，目标 19:00–19:30 回 Waikiki，堵车可能到 20:00。以上为路线规划估算，不是实时导航。12/28 去 HNL 改为酒店打车，不再归还欧胡租车。
 
 ## 12/3 钻石山门票确认
 
-依据用户提供的购物车明细及付款收据，12/26 两位成人 Entry 入园票已付款，预约 11:00–12:00（夏威夷时间），不含停车。按[官方预约说明](https://gostateparks.hawaii.gov/diamondhead/about)在 11:00–11:30 内入园；[官方 FAQ](https://gostateparks.hawaii.gov/diamondhead/faq)说明步行或接送访客可游览完毕后离场，12:00 不构成这次入园票的离场期限。约 13:00 结束仍为游玩计划，Han no 午餐尚未订位。首页、资料页、当日状态及待预约清单已同步；不保存收据图片、订单编号、授权码或付款明细。
+依据用户提供的购物车明细及付款收据，12/26 两位成人 Entry 入园票已付款，预约 11:00–12:00（夏威夷时间），不含停车。按[官方预约说明](https://gostateparks.hawaii.gov/diamondhead/about)在 11:00–11:30 内入园；[官方 FAQ](https://gostateparks.hawaii.gov/diamondhead/faq)说明步行或接送访客可游览完毕后离场，12:00 不构成这次入园票的离场期限。约 13:00 结束仍为游玩计划，13:30 Han no Waikiki 两位午餐已按后续确认页完成订位。首页、资料页、当日状态及待预约清单已同步；不保存收据图片、订单编号、授权码或付款明细。
 
 ## 12/3 确定 27 日目标时段
 
@@ -55,3 +55,8 @@
 依据用户提供的 Enterprise Reservation Confirmed 页面，12/27 07:30 在 Enterprise Hyatt Centric（2255 Kuhio Ave）取车，当天 22:00 同店夜间归还，均为夏威夷当地时间。车组为 Midsize SUV，Nissan Rogue 或同级，自动挡、无限里程。租车已确认，首页、出行资料、12/27 当日状态与取还车详情均标为已预订，并从待预订事项中移除。确认号及个人信息不进入公开仓库。
 
 按用户提供的 After-Hours Policy，并与 [Enterprise 门店官方页](https://www.enterprise.com/en/car-rental-locations/us/hi/hyatt-centric-36he.html)核对：从 349 Seaside Ave 进入 Hyatt Centric Parking Garage，取停车票放仪表台，停三楼 Enterprise 专用车位，取走随身物品、锁车，再把钥匙投入专用车位旁的投递箱。关门后自助还车政策列明 12:00 p.m. 至次日 9:00 a.m. 的关门时段；柜台正常营业时间单独记录，不将此范围解释为柜台营业时间。当天还车详情的地图直接搜索车库入口。行程、资料页和路线名称已同步替换 SIXT；其他日期及已订活动保持不变。公开数据不保存截图、付款金额、保险选择或个人预订信息。
+
+
+## 12/3 Han no Waikiki 午餐确认
+
+依据用户提供的 Reservation confirmed 页面，12/26（周六）13:30 HST，Han no Daidokoro / Waikiki，2 位，已订位。首页、出行资料、当日状态、午餐安排及地点详情已同步，并从待订位清单移除；钻石山下山后的交通须给已订午餐留出时间。公开仓库不保存确认截图、个人邮箱或专属预订链接。
