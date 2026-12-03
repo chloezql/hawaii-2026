@@ -1,4 +1,4 @@
-/* 行程来源：2026/11/16 完整排班表；航班、酒店和 PCC 依据预订截图更新，12/23 午餐依据用户订位确认、12/26 钻石山依据购物车明细及付款收据、12/27 古兰尼依据正式票券更新。
+/* 行程来源：2026/11/16 完整排班表；航班、酒店和 PCC 依据预订截图更新，12/23 午餐依据用户订位确认、12/26 钻石山依据购物车明细及付款收据、12/27 古兰尼依据正式票券、欧胡租车依据 Enterprise 预订确认页更新。
    仅 confirmed 标记的项目已预订。补充的公开航班时刻注明来源，与订单确认信息区分。
    公开数据不包含姓名、订单号、预订确认号或原始截图。 */
 window.TRIP = {
@@ -14,7 +14,7 @@ window.TRIP = {
     {id:'kona',name:'Kona Coast Resort',confirmed:true,area:'Keauhou · 大岛西岸',in:'2026-12-30',out:'2027-01-01',nights:2,checkin:'16:00',checkout:'10:00',room:'One bedroom Villa Honu（一卧室别墅）',address:'78-6842 Alii Drive, Kailua-Kona, HI 96740',phone:'+1 808-324-1721',official:'https://www.shellvacationsclub.com/club/resorts/kona_coast/index.page',query:'Kona Coast Resort 78-6842 Alii Drive Kailua-Kona HI 96740',note:'预订注明免费自行停车和免费 Wi-Fi。1/1 须在 10:00 前退房；取消条款与具体入住手续待补充。酒店地址与电话已按官网核对。'}
   ],
   rentals: [
-    {title:'欧胡 · Enterprise Hyatt Centric（待完成预订）',start:'12/27 07:30 · Hyatt Centric，2255 Kuhio Ave',end:'12/27 22:00 · 同店夜间自助还车',note:'按预订核对页安排，尚待预订确认。Midsize SUV，Nissan Rogue 或同级，自动挡、无限里程；时间均为夏威夷当地时间。还车从 349 Seaside Ave 进入车库，取停车票放仪表台，停三楼 Enterprise 专用车位，钥匙投入车位旁的投递箱。完整步骤见 12/27 当晚还车详情。'},
+    {title:'欧胡 · Enterprise Hyatt Centric（已预订）',confirmed:true,start:'12/27 07:30 · Hyatt Centric，2255 Kuhio Ave',end:'12/27 22:00 · 同店夜间自助还车',note:'已按 Enterprise 确认页完成预订。Midsize SUV，Nissan Rogue 或同级，自动挡、无限里程；时间均为夏威夷当地时间。还车从 349 Seaside Ave 进入车库，取停车票放仪表台，停三楼 Enterprise 专用车位，钥匙投入车位旁的投递箱。完整步骤见 12/27 当晚还车详情。'},
     {title:'大岛 · 东进西出',start:'12/28 · ITO 机场取车',end:'1/1 约 14:00 · KOA 机场还车',note:'预订时选异地还车。30 日带行李从 Hilo 向西岸移动，骑马场的具体位置和行车时间待核对。'}
   ],
   days: [
@@ -71,10 +71,10 @@ window.TRIP = {
       ]
     },
     {
-      date:'2026-12-27',area:'欧胡',region:'oahu',title:'开进山谷，再沿海向北',english:'The scenic way around.',intro:'07:30 取车，09:00–10:30 植物园，11:00 烤鸡，11:45 前签到，12:30 UTV Ride-Along 已订，预计 14:30 结束。下午沿海去北岸，晚餐回 Waikiki，22:00 夜间还车。',hotel:'halepuna',bookingLabel:'古兰尼 Ride-Along',transport:'全天自驾 · Enterprise Hyatt Centric · 07:30 取 / 22:00 还，预订待确认',route:['Enterprise 取车','植物园','Yummy 烤鸡','古兰尼','Sunset Beach','Laniakea Beach','Haleʻiwa','Waikiki 晚饭','Hyatt Centric 还车'],tags:['自驾日','古兰尼','北岸'],
-      meals:{breakfast:'取车前简单吃',lunch:'11:00 Yummy Huli Huli Chicken · 半鸡 + 蒜香虾饭',dinner:'约 19:30–20:30 回 Waikiki 简餐，22:00 前完成还车'},todo:['完成 Enterprise Hyatt Centric 单日租车预订，核对 12/27 07:30 取、22:00 还及夜间还车流程','保存古兰尼电子票，带与预订姓名一致的照片证件，11:45 前到 Ticket Office 签到','按当天路况调整海滩停留，目标 16:45 左右到 Haleʻiwa，先吃 Matsumoto 再逛街'],
+      date:'2026-12-27',area:'欧胡',region:'oahu',title:'开进山谷，再沿海向北',english:'The scenic way around.',intro:'07:30 取车，09:00–10:30 植物园，11:00 烤鸡，11:45 前签到，12:30 UTV Ride-Along 已订，预计 14:30 结束。下午沿海去北岸，晚餐回 Waikiki，22:00 夜间还车。',hotel:'halepuna',bookingLabel:'古兰尼 Ride-Along、租车',transport:'全天自驾 · Enterprise Hyatt Centric 已预订 · 07:30 取 / 22:00 还',route:['Enterprise 取车','植物园','Yummy 烤鸡','古兰尼','Sunset Beach','Laniakea Beach','Haleʻiwa','Waikiki 晚饭','Hyatt Centric 还车'],tags:['自驾日','古兰尼','北岸'],
+      meals:{breakfast:'取车前简单吃',lunch:'11:00 Yummy Huli Huli Chicken · 半鸡 + 蒜香虾饭',dinner:'约 19:30–20:30 回 Waikiki 简餐，22:00 前完成还车'},todo:['保存古兰尼电子票，带与预订姓名一致的照片证件，11:45 前到 Ticket Office 签到','按当天路况调整海滩停留，目标 16:45 左右到 Haleʻiwa，先吃 Matsumoto 再逛街'],
       events:[
-        {time:'07:30 · 预订待确认',type:'交通',title:'Enterprise Hyatt Centric 取车',text:'按当前预订核对页安排：12/27 07:30 在 Hyatt Centric 取车，当天 22:00 同店归还，均为夏威夷时间。门店地址 2255 Kuhio Ave，尚待完成预订。',place:'Enterprise Rent-A-Car Hyatt Centric 2255 Kuhio Ave Honolulu HI 96815',notes:['选定车组为 Midsize SUV，Nissan Rogue 或同级，自动挡、无限里程；具体车型以交车为准。','门店常规 07:30 开门；取车后前往植物园，09:00 开始游览。','门店电话 +1 808-973-7200；取车时核对夜间还车位置、投钥匙箱和燃油要求。','古兰尼沿海到 Haleʻiwa，路况正常约一小时；Sunset Beach、Laniakea 为沿途停靠，游玩与停车时间另计。当天交通按导航调整。','上述为规划估算，不是实时导航；目标约 19:00–19:30 回到 Waikiki，遇堵车可能到 20:00。']},
+        {time:'07:30',type:'交通',confirmed:true,title:'Enterprise Hyatt Centric 取车',text:'已预订：12/27 07:30 在 Hyatt Centric 取车，当天 22:00 同店归还，均为夏威夷时间。门店地址 2255 Kuhio Ave。',place:'Enterprise Rent-A-Car Hyatt Centric 2255 Kuhio Ave Honolulu HI 96815',notes:['选定车组为 Midsize SUV，Nissan Rogue 或同级，自动挡、无限里程；具体车型以交车为准。','门店常规 07:30 开门；取车后前往植物园，09:00 开始游览。','门店电话 +1 808-973-7200；取车时核对夜间还车位置、投钥匙箱和燃油要求。','古兰尼沿海到 Haleʻiwa，路况正常约一小时；Sunset Beach、Laniakea 为沿途停靠，游玩与停车时间另计。当天交通按导航调整。','上述为规划估算，不是实时导航；目标约 19:00–19:30 回到 Waikiki，遇堵车可能到 20:00。']},
         {time:'09:00–10:30',type:'自然',title:'Hoʻomaluhia 植物园',text:'开园后看山景、散步和拍照，留一个半小时。目标 10:30 离开，接着去吃烤鸡。',place:'Hoomaluhia Botanical Garden Kaneohe',notes:['此为计划停留时段，按当天开放和实际游览进度调整。','园内在指定停车区停车后下车散步，不沿道路临停。']},
         {time:'11:00',type:'餐饮',title:'Yummy Huli Huli Chicken',text:'11 点吃烤鸡午餐，半鸡套餐加蒜香虾饭，两个人分着吃。餐后直接前往古兰尼签到。',place:'Yummy Huli Huli Chicken 49-132 Kamehameha Hwy Kaneohe HI 96744',notes:['官网常规每日 10:00–17:00；临时安排以店方公告为准。','按排队和导航掌握离店时间，11:45 前到 Ticket Office 签到；遇等餐较久可外带。']},
         {time:'11:45 前',type:'交通',title:'古兰尼 Ticket Office 签到',text:'已订票券明确要求：12/27 最迟 11:45 到 Ticket Office 签到，提前 45 分钟。出示与预订姓名一致的照片证件，领取纸质登车票。',confirmed:true,place:'Kualoa Ranch Ticket Office 49-560 Kamehameha Hwy Kaneohe HI 96744',notes:['11:45 是到售票处办理签到的时间；停车、步行需在此前完成，按当天导航倒推午饭离店时间。','签到后前往指定乘车区，两位参加者都须到齐，并向导游出示纸质登车票。']},
@@ -83,7 +83,7 @@ window.TRIP = {
         {time:'约 16:00–16:30',type:'自然',title:'Laniakea Beach，看海、留意海龟',text:'沿海继续到 Laniakea Beach，计划停约 20–30 分钟，看海、留意海龟；是否出现随缘。',place:'Laniakea Beach Oahu Hawaii',notes:['按现场围绳与志愿者指示留出距离。','停留按停车和路况调整，优先争取 17:00 前后到小镇。']},
         {time:'目标 16:45–18:00',type:'散步',title:'Haleʻiwa 小镇 + Matsumoto 刨冰',text:'目标 16:45 左右到小镇，先吃 Matsumoto Shave Ice，再逛喜欢的商店，约 18:00 回程。',place:'Matsumoto Shave Ice Haleiwa Oahu Hawaii',notes:['官网常规 10:00–18:00，12/27 是周日；目标 17:00 前后到店，给排队留余量。','各商店关门时间不同；若古兰尼场次较晚，减少前面的海滩停留。','约 18:00 从 Haleʻiwa 出发，经岛中部公路和 H-2 / H-1 回 Waikiki；回程预留 60–90 分钟，堵车可能更久。']},
         {time:'约 19:30–20:30',type:'餐饮',title:'回 Waikiki，轻松吃晚饭',text:'返程后在 Waikiki 吃附近简餐，晚饭后加油、还车。',notes:['时间为回程预算，按北岸路况调整，先不订卡得很紧的固定时间晚餐。']},
-        {time:'22:00 前',type:'交通',title:'Enterprise 夜间还车 · 车库三楼',text:'按预订核对页，当天 22:00 还车，为 after-hours return。晚餐后按租约要求加油，再到 Hyatt Centric 车库完成自助还车；租车尚待预订确认。',place:'Hyatt Centric Waikiki Parking Garage 349 Seaside Ave Honolulu HI 96815',notes:['1. 从 349 Seaside Ave 进入 Hyatt Centric Parking Garage；这是还车车库入口。','2. 入库时取停车票，放在车内仪表台上。','3. 开到三楼（3rd floor），只停 Enterprise 标记的专用车位。','4. 取走全部随身物品，检查车内并锁车。','5. 将钥匙投入 Enterprise 专用车位旁的 drop box（钥匙投递箱）。','关门后可自助还车；官方 After-Hours Policy 列明 12:00 p.m. 至次日 9:00 a.m. 的关门时段，22:00 可按此流程归还。','还车时拍照保留车辆、油量、里程、停车位置及投钥匙记录。夜间还车由门店次日正式验车，责任按租约约定。','还车后回 Halepuna；次日退房后打车去 HNL，不再安排机场还欧胡租车。']}
+        {time:'22:00 前',type:'交通',confirmed:true,title:'Enterprise 夜间还车 · 车库三楼',text:'已确认当天 22:00 还车，为 after-hours return。晚餐后按租约要求加油，再到 Hyatt Centric 车库完成自助还车。',place:'Hyatt Centric Waikiki Parking Garage 349 Seaside Ave Honolulu HI 96815',notes:['1. 从 349 Seaside Ave 进入 Hyatt Centric Parking Garage；这是还车车库入口。','2. 入库时取停车票，放在车内仪表台上。','3. 开到三楼（3rd floor），只停 Enterprise 标记的专用车位。','4. 取走全部随身物品，检查车内并锁车。','5. 将钥匙投入 Enterprise 专用车位旁的 drop box（钥匙投递箱）。','关门后可自助还车；官方 After-Hours Policy 列明 12:00 p.m. 至次日 9:00 a.m. 的关门时段，22:00 可按此流程归还。','还车时拍照保留车辆、油量、里程、停车位置及投钥匙记录。夜间还车由门店次日正式验车，责任按租约约定。','还车后回 Halepuna；次日退房后打车去 HNL，不再安排机场还欧胡租车。']}
       ]
     },
     {

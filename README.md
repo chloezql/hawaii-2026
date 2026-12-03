@@ -2,7 +2,7 @@
 
 2026/12/23—2027/1/1，欧胡 5 晚 + Hilo 2 晚 + Kona 2 晚的中文旅行手册。
 
-手机优先，纯静态网站，无需安装依赖或构建。行程依据 ChatGPT「制定夏威夷行程」2026/11/16 最新完整排班表整理；往返及 12/28 HNL → ITO 岛间航班的 Alaska Airlines 经济舱机票均已按用户提供的订票信息确认；欧胡 Halepuna Waikiki by Halekulani 的 12/23–12/28 五晚住宿已按预订信息确认，15:00 后入住、12:00 前退房，无度假村费。Hilo Hawaiian Hotel（Trademark Collection by Wyndham）12/28–12/30 两晚住宿也已确认，15:00 入住、12:00 前退房，预订注明免费自行停车及免费 Wi-Fi。观星团接送或集合地点须按新酒店重新确认。Kona Coast Resort 的 12/30–1/1 两晚住宿已确认，房型为 One bedroom Villa Honu（一卧室别墅），16:00 后入住、10:00 前退房，预订注明免费自行停车和免费 Wi-Fi。三段航班与九晚住宿均已确认。12/24 两位成人的 PCC Aliʻi Lūʻau 与 Motor Coach 往返接送已付款：Ross / Seaside Avenue 09:55 前到场、10:05 发车，文化村票面 11:45（并非保证大巴到达时间），Hale Ohana 晚餐 16:30。HĀ 大秀为套餐包含项目，参考时间与 Gold 区说明来自 [PCC 官方套餐页](https://www.polynesia.com/packages/all/alii-luau-package)，具体座号及最终场次待核对完整票券。12/23 银座梅林 13:00 猪排午餐已按用户确认标为已订位，专属 Yelp 预约确认链接不进入公开仓库。其他租车、活动与餐厅仍待确认。地址和酒店电话参考[酒店官网](https://www.shellvacationsclub.com/club/resorts/kona_coast/index.page)。12/23 去程按日期、航线与 07:20 起飞时间匹配 AS811，11:10 HST 计划抵达，来源为 [Alaska 官方 2026 年 12 月时刻表第 10 页](https://public.alaskacargo.com/getmedia/e35baf10-59a4-4cd6-90a0-eda1ce157f62/cargoschedule-202612-all#page=10)（11/10 版本），航班号尚未与完整订单核对。当天据此安排取行李、打车寄存、已订 13:00 银座梅林午餐与 15:00 后入住；交通预算和延误时联系餐厅调整预约的安排写在各站详情。其余未提供的航班号和到达时间继续标为待补充。营业时间、节日班表及开放情况尚需核实。
+手机优先，纯静态网站，无需安装依赖或构建。行程依据 ChatGPT「制定夏威夷行程」2026/11/16 最新完整排班表整理；往返及 12/28 HNL → ITO 岛间航班的 Alaska Airlines 经济舱机票均已按用户提供的订票信息确认；欧胡 Halepuna Waikiki by Halekulani 的 12/23–12/28 五晚住宿已按预订信息确认，15:00 后入住、12:00 前退房，无度假村费。Hilo Hawaiian Hotel（Trademark Collection by Wyndham）12/28–12/30 两晚住宿也已确认，15:00 入住、12:00 前退房，预订注明免费自行停车及免费 Wi-Fi。观星团接送或集合地点须按新酒店重新确认。Kona Coast Resort 的 12/30–1/1 两晚住宿已确认，房型为 One bedroom Villa Honu（一卧室别墅），16:00 后入住、10:00 前退房，预订注明免费自行停车和免费 Wi-Fi。三段航班与九晚住宿均已确认。12/24 两位成人的 PCC Aliʻi Lūʻau 与 Motor Coach 往返接送已付款：Ross / Seaside Avenue 09:55 前到场、10:05 发车，文化村票面 11:45（并非保证大巴到达时间），Hale Ohana 晚餐 16:30。HĀ 大秀为套餐包含项目，参考时间与 Gold 区说明来自 [PCC 官方套餐页](https://www.polynesia.com/packages/all/alii-luau-package)，具体座号及最终场次待核对完整票券。12/23 银座梅林 13:00 猪排午餐已按用户确认标为已订位，专属 Yelp 预约确认链接不进入公开仓库。欧胡 Enterprise Hyatt Centric 单日租车已预订；大岛租车、其他活动与餐厅仍待确认。地址和酒店电话参考[酒店官网](https://www.shellvacationsclub.com/club/resorts/kona_coast/index.page)。12/23 去程按日期、航线与 07:20 起飞时间匹配 AS811，11:10 HST 计划抵达，来源为 [Alaska 官方 2026 年 12 月时刻表第 10 页](https://public.alaskacargo.com/getmedia/e35baf10-59a4-4cd6-90a0-eda1ce157f62/cargoschedule-202612-all#page=10)（11/10 版本），航班号尚未与完整订单核对。当天据此安排取行李、打车寄存、已订 13:00 银座梅林午餐与 15:00 后入住；交通预算和延误时联系餐厅调整预约的安排写在各站详情。其余未提供的航班号和到达时间继续标为待补充。营业时间、节日班表及开放情况尚需核实。
 
 ## 交互
 
@@ -37,7 +37,7 @@
 
 12/26 KCC 后直接去钻石山，11:00 入园门票已订、13:30 Han no Waikiki 午餐（待订），下午 Waikiki 海滩和附近逛街，晚间 ROKC 现场排位。门店及营业信息参考 [Han no 官网](https://hannodaidokoro.com/)、[TOTOYA 门店页](https://www.totoyahawaii.com/locations.html)、[Foodland 官网](https://foodland.com/stores/foodland-farms-ala-moana-honolulu)与 [ROKC 店主采访](https://alohastatedaily.com/2026/01/02/popular-new-york-city-cocktail-bar-is-open-in-honolulu/)，临近出行再复核。12/25 圣诞晚餐仍待选。
 
-12/27 用车已按最新核对页改为 Enterprise Hyatt Centric，07:30 取、22:00 还，租车尚待完成预订；详细更新见下文。北岸按 Sunset Beach → Laniakea → Haleʻiwa / Matsumoto 顺路安排；古兰尼 12:30 Ride-Along 已订，约 14:30 为按两小时时长推算的结束时间。[Matsumoto 官网](https://matsumotoshaveice.com/)常规 18:00 关门，因此 Sunset Beach 不等日落。Shark’s Cove 已按用户要求移除。撤回未经逐段导航核实的全天总车程，驾驶、停车与游玩时间分别记录；古兰尼沿海到 Haleʻiwa 约一小时，Sunset / Laniakea 是沿途停靠，停留和停车另算，避免分段重复叠加交通缓冲。参考 [Hawaii.com 沿海路线介绍](https://hawaii.com/blog/road-trip-drive-around-oahu-in-a-day)。18:00 从 Haleʻiwa 回程，目标 19:00–19:30 回 Waikiki，堵车可能到 20:00。以上为路线规划估算，不是实时导航。12/28 去 HNL 改为酒店打车，不再归还欧胡租车。
+12/27 用车已按预订确认页确认为 Enterprise Hyatt Centric，07:30 取、22:00 还；详细更新见下文。北岸按 Sunset Beach → Laniakea → Haleʻiwa / Matsumoto 顺路安排；古兰尼 12:30 Ride-Along 已订，约 14:30 为按两小时时长推算的结束时间。[Matsumoto 官网](https://matsumotoshaveice.com/)常规 18:00 关门，因此 Sunset Beach 不等日落。Shark’s Cove 已按用户要求移除。撤回未经逐段导航核实的全天总车程，驾驶、停车与游玩时间分别记录；古兰尼沿海到 Haleʻiwa 约一小时，Sunset / Laniakea 是沿途停靠，停留和停车另算，避免分段重复叠加交通缓冲。参考 [Hawaii.com 沿海路线介绍](https://hawaii.com/blog/road-trip-drive-around-oahu-in-a-day)。18:00 从 Haleʻiwa 回程，目标 19:00–19:30 回 Waikiki，堵车可能到 20:00。以上为路线规划估算，不是实时导航。12/28 去 HNL 改为酒店打车，不再归还欧胡租车。
 
 ## 12/3 钻石山门票确认
 
@@ -47,11 +47,11 @@
 
 用户选定 09:00–10:30 植物园、11:00 Yummy 烤鸡；现已按正式票券确认 12/27 两位成人的 12:30 两小时 UTV Ride-Along 预订，预计约 14:30 结束。票券明确要求 11:45 前到 Ticket Office 签到，出示与预订姓名一致的照片证件，并领取纸质登车票；随后两位参加者须到齐并向导游出示登车票。提前 45 分钟的要求亦与[古兰尼官方 FAQ](https://www.kualoa.jp/faq?lng=ja-JP)一致。停车和步行需在签到时间之前完成，午饭离店时间按当天导航倒推。下午目标为约 15:30–15:50 Sunset Beach、16:00–16:30 Laniakea、16:45–18:00 Haleʻiwa / Matsumoto，18:00 回程，19:30 左右 Waikiki 晚饭，22:00 前还车。所有到访时段均为规划，随实际结束、路况及停车调整；海滩短停，不等日落，优先保留小镇与刨冰时间。
 
-首页、资料页、12/27 当日状态及古兰尼详情均已改为已预订；租车仍暂定。公开仓库仅保留项目、日期、人数、场次和签到流程，不保存原始 PDF、确认编号、预订姓名或付款信息。
+首页、资料页、12/27 当日状态及古兰尼详情均已改为已预订；欧胡租车亦已按后续确认页完成预订。公开仓库仅保留项目、日期、人数、场次和签到流程，不保存原始 PDF、确认编号、预订姓名或付款信息。
 
 
 ## 12/3 Enterprise 单日租车与夜间还车
 
-依据用户最新预订核对页，12/27 07:30 在 Enterprise Hyatt Centric（2255 Kuhio Ave）取车，当天 22:00 同店夜间归还，均为夏威夷当地时间。车组为 Midsize SUV，Nissan Rogue 或同级，自动挡、无限里程。此截图尚非预订确认，保留待确认状态，不计入已预订数量。
+依据用户提供的 Enterprise Reservation Confirmed 页面，12/27 07:30 在 Enterprise Hyatt Centric（2255 Kuhio Ave）取车，当天 22:00 同店夜间归还，均为夏威夷当地时间。车组为 Midsize SUV，Nissan Rogue 或同级，自动挡、无限里程。租车已确认，首页、出行资料、12/27 当日状态与取还车详情均标为已预订，并从待预订事项中移除。确认号及个人信息不进入公开仓库。
 
 按用户提供的 After-Hours Policy，并与 [Enterprise 门店官方页](https://www.enterprise.com/en/car-rental-locations/us/hi/hyatt-centric-36he.html)核对：从 349 Seaside Ave 进入 Hyatt Centric Parking Garage，取停车票放仪表台，停三楼 Enterprise 专用车位，取走随身物品、锁车，再把钥匙投入专用车位旁的投递箱。关门后自助还车政策列明 12:00 p.m. 至次日 9:00 a.m. 的关门时段；柜台正常营业时间单独记录，不将此范围解释为柜台营业时间。当天还车详情的地图直接搜索车库入口。行程、资料页和路线名称已同步替换 SIXT；其他日期及已订活动保持不变。公开数据不保存截图、付款金额、保险选择或个人预订信息。
