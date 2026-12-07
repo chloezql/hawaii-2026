@@ -222,6 +222,17 @@ dialog::backdrop { background: #173b3c77; backdrop-filter: blur(3px); }
 .icon-button:hover { background: var(--sea); }
 .icon-button .icon { width: 19px; height: 19px; }
 .sheet-body { padding-top: 5px; }
+.event-links { display: grid; gap: 10px; margin: 20px 0; }
+.event-links .button { width: 100%; text-align: center; }
+.departure-options { margin: 24px 0; }
+.departure-options h3 { font-size: 1rem; font-weight: 500; }
+.departure-options > p { color: var(--muted); font-size: .875rem; line-height: 1.7; margin: 10px 0; }
+.departure-options table { width: 100%; border-collapse: collapse; font-size: .9375rem; font-variant-numeric: tabular-nums; }
+.departure-options th, .departure-options td { text-align: center; padding: 13px 5px; border-bottom: 1px solid var(--line); }
+.departure-options thead th { font-weight: 500; font-size: .8125rem; color: var(--muted); }
+.departure-options tbody th { font-weight: 600; }
+.departure-options .recommended { background: var(--sea-light, #e8f0eb); }
+.departure-options small { display: block; font-size: .75rem; font-weight: 400; }
 .sheet-meta { display: flex; gap: 8px; align-items: center; font-size: .875rem; color: var(--muted); }
 .sheet-meta .badge { margin-left: auto; }
 .sheet-body h2 { font-size: 1.75rem; font-weight: 500; margin: 17px 0 13px; line-height: 1.6; }

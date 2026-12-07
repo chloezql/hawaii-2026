@@ -1,8 +1,8 @@
-/* 行程来源：2026/11/16 完整排班表；航班、酒店和 PCC 依据预订截图更新，12/23 午餐与 12/26 Han no 午餐依据用户订位确认、12/26 钻石山依据购物车明细及付款收据、12/27 古兰尼依据正式票券、欧胡租车依据 Enterprise 预订确认页更新。
+/* 行程来源：2026/11/16 完整排班表；航班、酒店和 PCC 依据预订截图更新，12/23 午餐、12/25 观鲸与 Hau Tree、12/26 Han no 午餐依据用户订位确认、12/26 钻石山依据购物车明细及付款收据、12/27 古兰尼依据正式票券、欧胡租车依据 Enterprise 预订确认页更新。
    仅 confirmed 标记的项目已预订。补充的公开航班时刻注明来源，与订单确认信息区分。
-   公开数据不包含姓名、订单号、预订确认号或原始截图。 */
+   公开数据不展示姓名、订单号或原始截图；观鲸电子票链接按用户明确要求提供。 */
 window.TRIP = {
-  updated: '2026-12-03',
+  updated: '2026-12-06',
   flights: [
     {date:'2026-12-23',name:'飞往欧胡',airline:'Alaska Airlines',confirmed:true,cabin:'经济舱',from:'SFO',to:'HNL',depart:'07:20',arrive:'11:10',depZone:'旧金山 PST',arrZone:'檀香山 HST',scheduleSource:'https://public.alaskacargo.com/getmedia/e35baf10-59a4-4cd6-90a0-eda1ce157f62/cargoschedule-202612-all#page=10',note:'按 12/23 航线与 07:20 起飞时间匹配 AS811；11:10 计划抵达，飞行 5 小时 50 分。到达时刻来自 Alaska 官方 12 月时刻表（11/10 版本），以航司后续更新为准。航班号尚未与完整订单核对；行李额度按订单确认。'},
     {date:'2026-12-28',name:'欧胡 → 大岛',airline:'Alaska Airlines',confirmed:true,cabin:'经济舱',from:'HNL',to:'ITO',depart:'09:31',arrive:null,depZone:'檀香山 HST',arrZone:'Hilo HST',note:'已预订经济舱，09:31 从 HNL 起飞。航班号、到达时间、航站楼与行李额度待补充。欧胡租车计划于 12/27 晚归还，28 日从酒店打车去 HNL；到 ITO 后另取租车，并与观星团集合安排衔接。'},
@@ -48,14 +48,15 @@ window.TRIP = {
       ]
     },
     {
-      date:'2026-12-25',area:'欧胡',region:'oahu',title:'海上观鲸，沿岸兜风',english:'A Christmas by the sea.',intro:'吃好早餐再出海。午间用饭团轻轻垫一下，下午坐蓝线看海岸；圣诞晚餐餐厅待选。',hotel:'halepuna',transport:'观鲸接送／打车 · Trolley',route:['Waikiki','观鲸码头','蓝线环线','圣诞晚餐','Hilton'],tags:['海岛圣诞','观鲸','蓝线环游'],
-      meals:{breakfast:'酒店或附近 · 鸡蛋、吐司／三明治',lunch:'两个人先买两个饭团，饿了再补',dinner:'目标 17:30 圣诞晚餐 · 餐厅待选，福缘备选'},todo:['确认 10:00 观鲸场次、码头与接送','核对蓝线圣诞班表及候车地点','确定圣诞晚餐餐厅，核实 12/25 营业及订位','核对 12/25 Hilton 是否燃放烟花'],
+      date:'2026-12-25',area:'欧胡',region:'oahu',title:'海上观鲸，沿岸兜风',english:'A Christmas by the sea.',intro:'09:00 观鲸与 16:45 Hau Tree 户外晚餐已订。下船后吃午饭，下午暂定坐蓝线看海岸，再回酒店休息。',hotel:'halepuna',bookingLabel:'观鲸、Hau Tree 晚餐',transport:'观鲸码头自行步行／打车前往 · Blue Line · 晚餐打车',route:['Halepuna','Pink Sails 码头','Waikiki 午餐','蓝线环线','酒店休息','Hau Tree','Hilton'],tags:['海岛圣诞','观鲸','蓝线环游'],
+      meals:{breakfast:'酒店或附近 · 鸡蛋、吐司／三明治，出发前吃好',lunch:'约 11:00–12:00 回 Waikiki 吃午饭 · 餐厅待选',dinner:'已订 16:45 Hau Tree · 2 位 · Outdoor / Lanai 户外露台'},todo:['出发前完成两位参加者的观鲸电子免责书，并保存电子票','当天确认 Blue Line 班表、现场买票及候车位置','核对 12/25 Hilton 是否燃放烟花'],
       events:[
-        {time:'早餐',type:'餐饮',title:'先吃一顿扎实的早餐',text:'鸡蛋、吐司或三明治。今天午饭较轻，早餐不用省。',notes:['在酒店或附近解决，给前往码头留好时间。']},
-        {time:'10:00–11:30',type:'体验',title:'出海，寻找鲸鱼',text:'目标为纯观鲸船团，具体运营商和集合码头待定。',notes:['时段为计划，未订船团。','是否含接送、准确报到时间和天气取消政策，订前一起确认。']},
-        {time:'中午',type:'餐饮',title:'两个饭团，轻轻垫一下',text:'不安排正式午餐。两人先买两个饭团，饿了再补。',notes:['饭团在上 Trolley 前吃完。','晚餐以 17:30 左右为目标，午间按胃口安排即可。']},
-        {time:'约 13:00 · 2 小时车程预算',type:'体验',title:'Ocean View 蓝线，坐一圈',text:'沿东南海岸看风景，以坐完整个 loop 为主，不专门进 Sea Life Park。',place:'Waikiki Shopping Plaza Royal Hawaiian Avenue',notes:['圣诞当天是否运行与发车时间待确认。','规划从 Waikiki Shopping Plaza 的 Royal Hawaiian Avenue 一侧上车，具体候车点按运营方指示。','建议提前约 20 分钟到始发站候车。两小时是车程预算，排队候车另外留余量。','坐完回酒店休息；若班表不合适，就在 Waikiki 放松。']},
-        {time:'约 17:30',type:'餐饮',title:'圣诞晚餐 · 餐厅待选',text:'25 日晚餐尚未订位，福缘保留为备选；确认餐厅后再补地图。ROKC 已安排在 26 日晚。',notes:['福缘备选：致电 (808) 973-0168 核对圣诞营业和订位，目前未确认。','饭后是否去看烟花按实际结束时间与燃放公告决定。']},
+        {time:'早餐',type:'餐饮',title:'先吃好早餐，再去码头',text:'在酒店或附近吃鸡蛋、吐司或三明治，给前往码头留好时间。',notes:['若步行，建议约 08:00 从酒店出发；若打车，建议约 08:10 叫车。','交通时间为规划预留，目标 08:30 报到，以票券最新要求为准。']},
+        {time:'09:00–10:30 · 08:30 报到',type:'体验',confirmed:true,title:'Pink Sails · 出海寻找鲸鱼',text:'已订 12/25 09:00 Waikiki Whale Watching，2 位，时长 1 小时 30 分钟。自行到 Ala Wai Boat Harbor 集合，不含酒店接送。',place:'Pink Sails Waikiki 1 Holomoana Street Honolulu HI 96815',links:[{label:'查看观鲸电子票',url:'https://book.peek.com/bp/90d1916f-d0d2-493c-af15-2cbc6147f628/b_k9498nm;s=8ef67989386cc272?utm_source=widget'}],notes:['集合地址：1 Holomoana Street，Ala Wai Boat Harbor，靠近 Prince Waikiki。','从 Halepuna 步行粗估 25–30 分钟，打车粗估 10–15 分钟，等车另计；按当天导航调整。','提前 30 分钟、目标 08:30 报到；最终以票券或运营商通知为准。','预订截图显示电子免责书尚未签署；两位参加者出发前自行完成。','预计 10:30 返回码头，实际返航时间取决于海况。']},
+        {time:'约 11:00–12:00',type:'餐饮',title:'回 Waikiki，坐下来吃午饭',text:'看完鲸鱼后吃点东西，午餐餐厅待选。留出买蓝线票和排队时间。',notes:['饭团、简餐或咖啡厅都可以，按当天胃口选择；不再只安排两只饭团。','16:45 已订 Hau Tree 圣诞晚餐，午餐适量，食物在上 Trolley 前吃完。','午饭结束早就搭 11:50；常规目标为 12:30，想多休息可选 13:10。']},
+        {time:'首选 12:30–14:20',type:'体验',title:'Ocean View 蓝线，坐一圈',text:'暂定当天买票，沿东南海岸坐完整圈。下表列出午间前后班次，方便吃完午饭后选择。',place:'Waikiki Trolley Stop 307 Royal Hawaiian Ave Honolulu HI 96815',departures:[{buy:'11:30',depart:'11:50',back:'13:40'},{buy:'12:10',depart:'12:30',back:'14:20',recommended:true},{buy:'12:50',depart:'13:10',back:'15:00'},{buy:'13:30',depart:'13:50',back:'15:40'}],links:[{label:'查看官方完整时刻表',url:'https://waikikitrolley.com/full-schedule.pdf'},{label:'官方购票与现金说明',url:'https://waikikitrolley.com/frequently-asked-questions/'}],notes:['购票柜台：Waikiki Shopping Plaza 一楼，2250 Kalakaua Ave，常规 08:00–17:00。始发站候车在 307 Royal Hawaiian Ave，按现场指示排队。','可以现场买票，也可向司机用现金买 Blue Line 单线一日票；目前成人票价 $35/人，最终价格以现场为准。','下表购票／候车时间为建议提前 20 分钟的规划；出发和返回时间来自 12/6 核对的官方班表，路况或临时调整可能影响运行。','购票不预留某一班或座位，先到先上；优先从始发站排队，首选 12:30，13:10 为后备。','全程约 1 小时 50 分，以坐完整圈为主。Halona 按司机安排短停拍照，其他站先不自行下车等下一班，不专门进 Sea Life Park。','13:50 是当前班表最后一班，预计 15:40 回来，回酒店休息的时间较少。当天先查临时运营公告。']},
+        {time:'蓝线结束后–约 16:00',type:'休息',title:'回酒店，休息和换衣服',text:'按所搭蓝线的返回时间回 Halepuna 稍作休息，再打车去 Hau Tree。',notes:['首选班次预计 14:20 返回 Shopping Plaza；留足晚餐前休息与交通时间。','目标 16:40 到餐厅，叫车时间按当天导航倒推；带件薄外套应对日落后的海风。']},
+        {time:'16:45 · 16:40 到店',type:'餐饮',confirmed:true,title:'Hau Tree · 海边圣诞晚餐',text:'已订 12/25 16:45，2 位，Outdoor · Lanai 户外露台用餐区。圣诞当天为四道菜固定菜单。',place:'Hau Tree 2863 Kalakaua Ave Honolulu HI 96815',notes:['目标 16:40 到店；餐厅提供 15 分钟到店宽限期，预计晚于 17:00 应提前联系，不能默认继续保留座位。','户外露台区域已确认，具体靠海桌位及无遮挡视野不保证。','饭后按当晚烟花公告和用餐结束时间，安排前往 Hilton 海边。']},
         {time:'19:45 · 待核实',type:'散步',title:'如果有烟花，就去海边',text:'Hilton 烟花作为可选安排，须先确认当天是否燃放。',place:'Hilton Hawaiian Village Waikiki',optional:true,notes:['不把常规周五烟花时间视为圣诞当天的保证。','未燃放或太累时，直接在附近散步、回酒店。']}
       ]
     },

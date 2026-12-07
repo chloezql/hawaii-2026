@@ -12,7 +12,7 @@
 - **吃住交通**：当天页首一键查看餐食、酒店地图、用车和待确认事项；不再在每日列表里重复展示。
 - **全站导航**：只保留旅程、地图、资料三个入口；网站标志回到总览。
 - **地点地图**：地区筛选、名称搜索、地图入口及 CSV 下载。地图只包含有明确名称的地点，不把未确定的集合点当成导航目的地。
-- **出行资料**：已预订及候选航班、酒店、租车和按天整理的待确认事项，不含个人身份资料或订单凭证。
+- **出行资料**：已预订及候选航班、酒店、租车和按天整理的待确认事项，不含个人身份资料；12/25 观鲸详情按用户明确要求提供电子票入口。
 
 ## 本地预览
 
@@ -35,7 +35,7 @@
 
 12/23 午后 Ala Moana，晚餐 TOTOYA Piikoi，回程前 Foodland 买水、水果和小吃；13:00 银座梅林已订午餐保留。12/24 已订 Island Vintage 早餐，Cafe / Wine Bar 均可，时刻待补；早餐后买两个饭团，09:55 前到 Ross 集合，外食携带按 [PCC 规则](https://www.polynesia.com/faq/park-rules)核对。
 
-12/26 KCC 后直接去钻石山，11:00 入园门票已订、13:30 Han no Waikiki 两位午餐已订，下午 Waikiki 海滩和附近逛街，晚间 ROKC 现场排位。门店及营业信息参考 [Han no 官网](https://hannodaidokoro.com/)、[TOTOYA 门店页](https://www.totoyahawaii.com/locations.html)、[Foodland 官网](https://foodland.com/stores/foodland-farms-ala-moana-honolulu)与 [ROKC 店主采访](https://alohastatedaily.com/2026/01/02/popular-new-york-city-cocktail-bar-is-open-in-honolulu/)，临近出行再复核。12/25 圣诞晚餐仍待选。
+12/26 KCC 后直接去钻石山，11:00 入园门票已订、13:30 Han no Waikiki 两位午餐已订，下午 Waikiki 海滩和附近逛街，晚间 ROKC 现场排位。门店及营业信息参考 [Han no 官网](https://hannodaidokoro.com/)、[TOTOYA 门店页](https://www.totoyahawaii.com/locations.html)、[Foodland 官网](https://foodland.com/stores/foodland-farms-ala-moana-honolulu)与 [ROKC 店主采访](https://alohastatedaily.com/2026/01/02/popular-new-york-city-cocktail-bar-is-open-in-honolulu/)，临近出行再复核。12/25 观鲸与 Hau Tree 圣诞晚餐已按 12/6 后续确认完成预订。
 
 12/27 用车已按预订确认页确认为 Enterprise Hyatt Centric，07:30 取、22:00 还；详细更新见下文。北岸按 Sunset Beach → Laniakea → Haleʻiwa / Matsumoto 顺路安排；古兰尼 12:30 Ride-Along 已订，约 14:30 为按两小时时长推算的结束时间。[Matsumoto 官网](https://matsumotoshaveice.com/)常规 18:00 关门，因此 Sunset Beach 不等日落。Shark’s Cove 已按用户要求移除。撤回未经逐段导航核实的全天总车程，驾驶、停车与游玩时间分别记录；古兰尼沿海到 Haleʻiwa 约一小时，Sunset / Laniakea 是沿途停靠，停留和停车另算，避免分段重复叠加交通缓冲。参考 [Hawaii.com 沿海路线介绍](https://hawaii.com/blog/road-trip-drive-around-oahu-in-a-day)。18:00 从 Haleʻiwa 回程，目标 19:00–19:30 回 Waikiki，堵车可能到 20:00。以上为路线规划估算，不是实时导航。12/28 去 HNL 改为酒店打车，不再归还欧胡租车。
 
@@ -60,3 +60,12 @@
 ## 12/3 Han no Waikiki 午餐确认
 
 依据用户提供的 Reservation confirmed 页面，12/26（周六）13:30 HST，Han no Daidokoro / Waikiki，2 位，已订位。首页、出行资料、当日状态、午餐安排及地点详情已同步，并从待订位清单移除；钻石山下山后的交通须给已订午餐留出时间。公开仓库不保存确认截图、个人邮箱或专属预订链接。
+
+
+## 12/6 圣诞观鲸、Hau Tree 与 Blue Line
+
+依据用户提供的预订确认，12/25 两位的 Pink Sails Waikiki Whale Watching 已订 09:00，时长 1 小时 30 分；目标 08:30 报到，自行前往 1 Holomoana Street 的码头。按用户明确要求，在观鲸详情加入所提供的电子票链接；这一链接随静态网站公开，其余姓名、二维码截图和订单编号不单独展示。用户截图显示免责书尚未签署，列为出发前待办。
+
+Hau Tree 已订 12/25 16:45、两位、Outdoor · Lanai；目标 16:40 到店，预订页注明 15 分钟到店宽限期。午饭改为约 11:00–12:00 回 Waikiki 吃简餐，蓝线结束后回酒店休息、换衣服，再去晚餐。首页、每日状态、餐食及资料页同步已订状态。
+
+Blue Line 仍为计划、未买票。按 12/6 核对的[官方完整时刻表](https://waikikitrolley.com/full-schedule.pdf)，Shopping Plaza 午间可选出发／返回为 11:50／13:40、12:30／14:20（首选）、13:10／15:00、13:50／15:40（末班）。表格另列建议提前 20 分钟的购票候车时间；该建议不属于运营商保证。全圈约 110 分钟，以不自行下车等下一班为规划。根据[官方 FAQ](https://waikikitrolley.com/frequently-asked-questions/)，可在 Shopping Plaza 一楼柜台现场买票，也可向司机用现金购买单线日票；购票不预留班次或座位。出发前复核临时班表。
