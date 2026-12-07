@@ -69,3 +69,10 @@
 Hau Tree 已订 12/25 16:45、两位、Outdoor · Lanai；目标 16:40 到店，预订页注明 15 分钟到店宽限期。午饭改为约 11:00–12:00 回 Waikiki 吃简餐，蓝线结束后回酒店休息、换衣服，再去晚餐。首页、每日状态、餐食及资料页同步已订状态。
 
 Blue Line 仍为计划、未买票。按 12/6 核对的[官方完整时刻表](https://waikikitrolley.com/full-schedule.pdf)，Shopping Plaza 午间可选出发／返回为 11:50／13:40、12:30／14:20（首选）、13:10／15:00、13:50／15:40（末班）。表格另列建议提前 20 分钟的购票候车时间；该建议不属于运营商保证。全圈约 110 分钟，以不自行下车等下一班为规划。根据[官方 FAQ](https://waikikitrolley.com/frequently-asked-questions/)，可在 Shopping Plaza 一楼柜台现场买票，也可向司机用现金购买单线日票；购票不预留班次或座位。出发前复核临时班表。
+
+
+## 12/7 欧胡待补清单与 PCC 接送
+
+按用户要求，将欧胡逐日核查结果加入资料页「欧胡：还缺什么」，并同步当天「吃住交通」的待确认事项：12/24 早餐具体门店及时间、PCC 电子票与大秀座位、返程接送信息；12/25 早餐和午餐 cafe；12/26 咖啡水果弹性选择；12/27 早餐和晚餐备选；12/28 离店及行李安排。已有预订与未买票的蓝线保持原状态。
+
+PCC 明确标注「已付款，个人电子票链接待补」，不将官网帮助链接当成实际电子票。09:35 从酒店出发属于规划建议，09:55 Ross / Seaside 人行道集合与 10:05 发车来自接送凭证；返程集合点、发车时间及 Waikiki 下车点须向司机确认。补充[官方手机票说明](https://www.polynesia.com/know-before-you-go)和[报到／接送规则](https://www.polynesia.com/faq/ticket-information)入口。植物园普通游览与需预约钓鱼活动分别说明，开放信息参考[市政府官网](https://www.honolulu.gov/dpr/honolulu-botanical-gardens/hoomaluhia-botanical-garden/)。
