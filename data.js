@@ -2,20 +2,20 @@
    仅 confirmed 标记的项目已预订。补充的公开航班时刻注明来源，与订单确认信息区分。
    公开数据不展示姓名、订单号或原始截图；观鲸电子票链接按用户明确要求提供。 */
 window.TRIP = {
-  updated: '2026-12-07',
+  updated: '2026-12-09',
   flights: [
     {date:'2026-12-23',name:'飞往欧胡',airline:'Alaska Airlines',confirmed:true,cabin:'经济舱',from:'SFO',to:'HNL',depart:'07:20',arrive:'11:10',depZone:'旧金山 PST',arrZone:'檀香山 HST',scheduleSource:'https://public.alaskacargo.com/getmedia/e35baf10-59a4-4cd6-90a0-eda1ce157f62/cargoschedule-202612-all#page=10',note:'按 12/23 航线与 07:20 起飞时间匹配 AS811；11:10 计划抵达，飞行 5 小时 50 分。到达时刻来自 Alaska 官方 12 月时刻表（11/10 版本），以航司后续更新为准。航班号尚未与完整订单核对；行李额度按订单确认。'},
-    {date:'2026-12-28',name:'欧胡 → 大岛',airline:'Alaska Airlines',confirmed:true,cabin:'经济舱',from:'HNL',to:'ITO',depart:'09:31',arrive:null,depZone:'檀香山 HST',arrZone:'Hilo HST',note:'已预订经济舱，09:31 从 HNL 起飞。航班号、到达时间、航站楼与行李额度待补充。欧胡租车计划于 12/27 晚归还，28 日从酒店打车去 HNL；到 ITO 后另取租车，并与观星团集合安排衔接。'},
+    {date:'2026-12-28',name:'欧胡 → 大岛 · 10:28 计划抵达',airline:'Alaska Airlines',confirmed:true,cabin:'经济舱',from:'HNL',to:'ITO',depart:'09:31',arrive:'10:28',depZone:'檀香山 HST',arrZone:'Hilo HST',note:'机票已预订经济舱；暂按 AS1032 排程，09:31 从 HNL 起飞、10:28 计划抵达 ITO，航班号和到达时间须用订单复核，航站楼及行李额度待补充。两端均为 HST。28 日从 Halepuna 打车去 HNL；大岛租车待订，目标约 11:30 在 ITO 取车，再去 Hilo Hawaiian Hotel 寄存行李。下午先游 ʻAkaka 瀑布并回酒店入住，傍晚视天气自驾到 Maunakea VIS，不上山顶。'},
     {date:'2027-01-01',name:'回到旧金山',airline:'Alaska Airlines',confirmed:true,cabin:'经济舱',from:'KOA',to:'SFO',depart:'16:53',arrive:null,depZone:'Kona HST',arrZone:'旧金山 PST',note:'已预订经济舱。航班号、到达时间、航站楼与行李额度待补充。暂按 14:00 左右还车，再接驳去航站楼。'}
   ],
   hotels: [
     {id:'halepuna',name:'Halepuna Waikiki by Halekulani',confirmed:true,area:'Waikiki · 欧胡',in:'2026-12-23',out:'2026-12-28',nights:5,checkin:'15:00',checkout:'12:00',address:'2233 Helumoa Road, Honolulu, HI 96815',phone:'+1 808-921-7272',query:'Halepuna Waikiki by Halekulani 2233 Helumoa Road Honolulu HI 96815',note:'本次预订注明无度假村费。若入住当天 21:00 后抵达，须直接联系酒店，以免预订被取消。欧胡租车计划于 27 日晚归还，不安排酒店过夜停车。'},
-    {id:'hilo-hawaiian',name:'Hilo Hawaiian Hotel',confirmed:true,area:'Hilo · 大岛东岸',in:'2026-12-28',out:'2026-12-30',nights:2,checkin:'15:00',checkout:'12:00',query:'Hilo Hawaiian Hotel Trademark Collection by Wyndham Hilo Hawaii',note:'预订注明免费自行停车和免费 Wi-Fi。房型、取消条款和行李寄存安排待补充；观星团能否到这家酒店接送、具体集合地点与时间须向团方确认。'},
+    {id:'hilo-hawaiian',name:'Hilo Hawaiian Hotel',confirmed:true,area:'Hilo · 大岛东岸',in:'2026-12-28',out:'2026-12-30',nights:2,checkin:'15:00',checkout:'12:00',query:'Hilo Hawaiian Hotel Trademark Collection by Wyndham Hilo Hawaii',note:'预订注明免费自行停车和免费 Wi-Fi。房型、取消条款和提前寄存行李安排待确认；寄存不等于提前入住。12/28 取车后先寄存、午饭及游览 ʻAkaka 瀑布，约 15:00 回酒店入住，再拿保暖衣物、简餐和水，自驾去 Maunakea VIS。12/30 计划 10:00 退房并带齐行李前往 Honokaʻa、Waimea 和已订的 Kahua Ranch 骑马。'},
     {id:'kona',name:'Kona Coast Resort',confirmed:true,area:'Keauhou · 大岛西岸',in:'2026-12-30',out:'2027-01-01',nights:2,checkin:'16:00',checkout:'10:00',room:'One bedroom Villa Honu（一卧室别墅）',address:'78-6842 Alii Drive, Kailua-Kona, HI 96740',phone:'+1 808-324-1721',official:'https://www.shellvacationsclub.com/club/resorts/kona_coast/index.page',query:'Kona Coast Resort 78-6842 Alii Drive Kailua-Kona HI 96740',note:'预订注明免费自行停车和免费 Wi-Fi。1/1 须在 10:00 前退房；取消条款与具体入住手续待补充。酒店地址与电话已按官网核对。'}
   ],
   rentals: [
     {title:'欧胡 · Enterprise Hyatt Centric（已预订）',confirmed:true,start:'12/27 07:30 · Hyatt Centric，2255 Kuhio Ave',end:'12/27 22:00 · 同店夜间自助还车',note:'已按 Enterprise 确认页完成预订。Midsize SUV，Nissan Rogue 或同级，自动挡、无限里程；时间均为夏威夷当地时间。还车从 349 Seaside Ave 进入车库，取停车票放仪表台，停三楼 Enterprise 专用车位，钥匙投入车位旁的投递箱。完整步骤见 12/27 当晚还车详情。'},
-    {title:'大岛 · 东进西出',start:'12/28 · ITO 机场取车',end:'1/1 约 14:00 · KOA 机场还车',note:'预订时选异地还车。30 日带行李从 Hilo 向西岸移动，骑马场的具体位置和行车时间待核对。'}
+    {title:'大岛 · 东进西出（待订）',confirmed:false,start:'12/28 约 11:30 · ITO 机场取车',end:'1/1 约 14:00 · KOA 异地还车',note:'待预订，选择 ITO 取车、KOA 异地还车，车行和车型尚未确定。12/28 仅自驾到 Maunakea VIS 游客中心，不上山顶；至 VIS 为铺装路，无需为了这段特意租四驱，仍须核对租约是否允许所走道路。12/30 带全部行李从 Hilo 经 Honokaʻa、Waimea、Kahua Ranch 前往 Kona Coast Resort。车程和到访时间均为规划估算。'}
   ],
   days: [
     {
@@ -88,14 +88,21 @@ window.TRIP = {
       ]
     },
     {
-      date:'2026-12-28',area:'Hilo',region:'hilo',title:'换一座岛，去云海上等日落',english:'From ocean blue to starlight.',intro:'上午飞到大岛东岸，下午交给观星团。接送或集合地点待团方确认。',hotel:'hilo-hawaiian',checkout:'halepuna',transport:'打车去 HNL · ITO 取车 · 团车',route:['HNL','ITO','Hilo Hawaiian Hotel','Suisan','观星团'],tags:['岛间飞行','日落观星'],
-      meals:{breakfast:'退房前或机场简餐',lunch:'Suisan · poke',dinner:'视观星团是否含餐安排'},todo:['补充岛间航班号、到达时间与行李额度，核对酒店到机场的交通','确定 ITO 取车、KOA 异地还车订单','补充 Hilo Hawaiian Hotel 房型、取消条款与行李寄存安排','向观星团确认 Hilo Hawaiian Hotel 的接送或集合地点、时间、含餐及结束时间'],
+      date:'2026-12-28',area:'Hilo',region:'hilo',title:'瀑布之后，在山上等星星',english:'From waterfalls to starlight.',intro:'09:31 起飞、10:28 计划抵达 ITO，约 11:30 取车。寄存后吃 Suisan，下午游 ʻAkaka 瀑布，再回酒店约 15:00 入住。15:45 视天气自驾去 Maunakea VIS 看日落、星星，约 21:00 回酒店；不上山顶。',hotel:'hilo-hawaiian',checkout:'halepuna',transport:'打车去 HNL · ITO 约 11:30 取车（待订）· 自驾 ʻAkaka／酒店／Maunakea VIS，车程均为估算',route:['HNL','ITO 取车','Hilo Hawaiian 寄存','Suisan','ʻAkaka Falls','Hilo Hawaiian 入住','Maunakea VIS','Sunset Hill（视体力）','VIS 观星','Hilo Hawaiian'],tags:['岛间飞行','ʻAkaka 瀑布','VIS 自驾观星'],
+      meals:{breakfast:'退房前或机场简餐',lunch:'约 12:00 Suisan · poke',dinner:'约 15:00 回酒店后买好简餐和水，带往 VIS；天气或山路不适合就留在 Hilo 吃晚饭'},todo:['用订单复核 AS1032 航班号及 10:28 计划到达时间，补充航站楼与行李额度','预订 12/28 约 11:30 ITO 取车 → 1/1 约 14:00 KOA 异地还车，并核对 VIS 路线租约条款','确认 Hilo Hawaiian 提前寄存行李、房型和取消条款，约 15:00 正常入住','出发前核对 ʻAkaka 步道开放段并提前缴费；两人一车预算 $20，带信用卡','当天核对 Maunakea VIS 天气、山路及停车情况，准备厚外套、帽子、手套、简餐和水；条件不适合则取消上山'],
       events:[
         {time:'早上',type:'交通',title:'退房，打车去 HNL',text:'欧胡租车计划在 27 日晚归还。带齐行李，从 Halepuna 打车去机场。',place:'Daniel K Inouye International Airport Honolulu',notes:['按 09:31 起飞、航空公司办理手续要求与早间路况倒推酒店出发时间。']},
-        {time:'09:31 起飞',type:'交通',title:'欧胡 → Hilo',text:'Alaska Airlines 经济舱已预订。09:31 从 HNL 起飞，两端均使用夏威夷当地时间。',flight:1,notes:['航班号、到达时间、航站楼与行李额度待补充。','按 09:31 起飞时间核对酒店退房、打车到 HNL 的安排，并向观星团确认集合衔接。']},
-        {time:'抵达后',type:'住宿',title:'ITO 取车，前往酒店',text:'Hilo Hawaiian Hotel 已预订，12/28–12/30，共 2 晚。提前抵达时的行李寄存安排待向酒店确认。',hotel:'hilo-hawaiian',place:'Hilo Hawaiian Hotel Trademark Collection by Wyndham Hilo Hawaii',notes:['岛上用车从 ITO 取、KOA 还，预订时选择异地还车。','入住及退房时间均为夏威夷当地时间。预订注明免费自行停车和免费 Wi-Fi。','酒店房型、取消条款和观星团接送或集合地点待补充或确认。']},
-        {time:'午餐',type:'餐饮',title:'Suisan，来一碗 poke',text:'先吃午饭，再按团方确认的地点和时间集合。',place:'Suisan Fish Market Hilo',notes:['核对当天营业和团方集合时间，若冲突就改简餐。']},
-        {time:'下午 → 晚间 · 接送时间待定',type:'体验',title:'云海、日落，然后满天星星',text:'计划参加观星团。能否到 Hilo Hawaiian Hotel 接送、具体集合地点与时间须由团方确认。路线与观景地点以所选团为准。',notes:['具体运营商、接送或集合时间、结束时间与是否含晚餐都未确定。','按团方确认的地点集合，不自行开租车追赶团车。','装备、海拔与参加要求按团方说明核对。']}
+        {time:'09:31 起飞 · 10:28 计划抵达',type:'交通',title:'欧胡 → Hilo · 暂按 AS1032',text:'Alaska Airlines 经济舱机票已预订。按 AS1032 排程，09:31 从 HNL 起飞、约 10:28 计划抵达 ITO；航班号与到达时间仍须用订单复核。',flight:1,notes:['起飞和计划抵达均为夏威夷当地时间 HST；10:28 不代表已核对完整订单或保证准点。','航站楼与行李额度待补充；抵达后取行李，再按租车订单办理取车。']},
+        {time:'约 11:30',type:'交通',confirmed:false,title:'ITO 取车 · 租车待订',text:'目标约 11:30 在 ITO 机场取车；计划 1/1 约 14:00 在 KOA 异地还车，车行、车型与订单均待确定。',place:'Hilo International Airport Car Rental ITO Hawaii',notes:['取车时间按航班、行李及柜台办理进度调整。','当天到 Maunakea 仅去 VIS；铺装路段无需为此特意租四驱，仍要核对租车条款。']},
+        {time:'取车后',type:'住宿',title:'Hilo Hawaiian，先寄放行李',text:'开车到 Hilo Hawaiian Hotel 寄放行李，再去吃午饭；提前寄存待酒店确认，不等于提前入住。',place:'Hilo Hawaiian Hotel Trademark Collection by Wyndham Hilo Hawaii',notes:['12/28–12/30 两晚住宿已订，正常入住为 15:00 后。','若不能提前寄存，向酒店确认替代安排；随身证件和贵重物品自行保管。']},
+        {time:'约 12:00',type:'餐饮',title:'Suisan，来一碗 poke',text:'寄存行李后吃 poke 午饭，目标 12:45 从 Hilo 出发去 ʻAkaka 瀑布。',place:'Suisan Fish Market Hilo',notes:['按取车和寄存进度调整；核对当天营业，来不及就买外带简餐。']},
+        {time:'12:45 出发 · 13:15–14:15 游览',type:'自然',title:'ʻAkaka Falls · 瀑布和雨林步道',text:'从 Hilo 向北开约 25–30 分钟，13:15–14:15 预留停车、走步道和拍照。',place:'Akaka Falls State Park Honomu Hawaii',links:[{label:'ʻAkaka 官方开放与缴费说明',url:'https://dlnr.hawaii.gov/dsp/parks/hawaii/akaka-falls-state-park/'}],notes:['完整环线 0.4 英里、约 640 米，有台阶；按当日开放路段游览。','非居民两人门票加一辆车停车费共 $20，只收卡；无需预约。','园方建议到访前缴费，现场手机信号较弱；保留缴费凭证。','ʻAkaka 在 Hilo 北边，不在去 Maunakea VIS 的路上；游览后先回酒店，不从瀑布直接上山。']},
+        {time:'14:15–14:45',type:'交通',title:'开回 Hilo，先回酒店',text:'结束瀑布游览后开约 25–30 分钟回 Hilo，目标约 15:00 办理正常入住。',place:'Hilo Hawaiian Hotel Trademark Collection by Wyndham Hilo Hawaii',notes:['车程是估算；若航班、午饭或瀑布延误，压缩游览，保留入住与上山前准备时间。']},
+        {time:'约 15:00',type:'住宿',title:'入住、取保暖衣物和准备简餐',text:'约 15:00 回 Hilo Hawaiian Hotel 入住，拿厚外套、帽子、手套，买好简餐和水，再决定是否按天气上山。',hotel:'hilo-hawaiian',place:'Hilo Hawaiian Hotel Trademark Collection by Wyndham Hilo Hawaii',notes:['提前寄存与正式入住分别安排；入住以酒店房间准备情况为准。','目标 15:45 出发；不依赖 VIS 提供外套出租或正餐。']},
+        {time:'15:45 出发 · 16:35–16:45 抵达',type:'交通',title:'经 Saddle Road，自驾到 Maunakea VIS',text:'从酒店经 Saddle Road 开约 50–60 分钟，到 Visitor Information Station（VIS）停车，留出找车位和适应海拔的时间。',place:'Maunakea Visitor Information Station Hawaii',links:[{label:'VIS 官方观星与开放说明',url:'https://hilo.hawaii.edu/maunakea/visitor-information/stargazing.php'}],notes:['仅到 VIS 游客中心，不上山顶；这段是铺装路，不需要为了此行特意租四驱，仍须核对租约。','VIS 约海拔 2,800 米；先在附近适应，步行安排按体力决定。','VIS 普通到访免费、无需预约；不承诺望远镜、工作人员讲解或外套出租。','当天山路、风雨或云况不适合就留在 Hilo 吃晚饭，不勉强上山。']},
+        {time:'约 17:15–18:05',type:'徒步',title:'Sunset Hill · 视体力看日落',text:'约 17:15 视体力从 VIS 附近步行到 Sunset Hill，约 17:50–18:05 看日落；实际可见时间随地形、云况变化。',place:'Sunset Hill Puukalepeamoa Maunakea Visitor Information Station Hawaii',optional:true,notes:['步行不是必做项目；累了或不适应海拔就留在 VIS 附近，必要时提前返回 Hilo。','日落时段为规划参考，不保证能看到日落。']},
+        {time:'19:15–20:00 · 天气好才去',type:'体验',title:'VIS 附近，抬头看星星',text:'天黑后在 VIS 附近自行看星星。12/28 天文暮光约 19:11 结束，月亮约 23:00 升起，计划 20:00 左右离开。',place:'Maunakea Visitor Information Station Hawaii',links:[{label:'查看 CFHT 2026 天文时刻',url:'https://www.cfht.hawaii.edu/Temporal/SkyCalendars/2026/'}],optional:true,notes:['CFHT 历表以 Maunakea 山顶位置及海拔计算，时刻仅作 VIS 观星规划参考，现场地形与天气优先。','自行观星无需预约；不把望远镜或讲解当成保证提供的服务。','天气好、路况适合才去；若云层遮挡或体力不适，提前回 Hilo。']},
+        {time:'约 20:00 出发 · 20:50–21:00 抵达',type:'交通',title:'下山回 Hilo Hawaiian Hotel',text:'约 20:00 从 VIS 开回酒店，估算约 50–60 分钟，目标 20:50–21:00 抵达休息。',place:'Hilo Hawaiian Hotel Trademark Collection by Wyndham Hilo Hawaii',notes:['车程是估算，夜间按路况行驶，必要时提前下山。','山路或天气不适合时，本晚改为留在 Hilo 吃饭和休息。']}
       ]
     },
     {
@@ -111,15 +118,17 @@ window.TRIP = {
       ]
     },
     {
-      date:'2026-12-30',area:'Hilo → Kona',region:'kona',title:'骑过牧场，慢慢去西岸',english:'Through the green highlands.',intro:'带上行李离开 Hilo。骑马之后经过 Honokaʻa 和 Waimea，傍晚在 Kona Coast Resort 安顿。',hotel:'kona',checkout:'hilo-hawaiian',transport:'自驾换酒店 · 行李随车',route:['Hilo','骑马','Honokaʻa','Waipiʻo 观景台','Waimea','Kona Coast Resort'],tags:['骑马','高地牧场','换酒店'],
-      meals:{breakfast:'出发前简单吃',lunch:'Honokaʻa 午餐',dinner:'Kona Coast Resort 附近简餐'},todo:['确定骑马运营商、地址、场次与参加要求','按骑马场实际地址核对早上车程','补充 Kona Coast Resort 取消条款与具体入住手续','核对 Waipiʻo 观景台开放及停车安排'],
+      date:'2026-12-30',area:'Hilo → Kona',region:'kona',title:'骑过牧场，慢慢去西岸',english:'Through the green highlands.',intro:'10:00 从 Hilo 退房，经 Honokaʻa 和 Waimea 午饭，再到 Kahua Ranch。Naʻalapa 两位 1.5 小时短线已订，14:30 签到、15:00–16:30 骑马。之后直接去 Kona Coast Resort，预计 18:00–18:15 抵达；Hāpuna 日落仅作有余量时的可选。',hotel:'kona',checkout:'hilo-hawaiian',bookingLabel:'Naʻalapa 骑马',transport:'自驾换酒店 · 10:00 Hilo 出发 · 14:30 Kahua Ranch 签到 · 行李随车，车程均为估算',route:['Hilo Hawaiian 退房','Honokaʻa','Waipiʻo Lookout（可选）','Waimea 午饭','Kahua Ranch／Naʻalapa','Hāpuna（有余量才去）','Kona Coast Resort'],tags:['已订骑马','高地牧场','换酒店'],
+      meals:{breakfast:'在 Hilo 简单吃早餐，10:00 退房出发',lunch:'约 12:30–13:30 Waimea 午饭 · 首选 Waimea Butcher Shop，营业待核实',dinner:'约 18:00–18:15 抵达 Kona Coast Resort 后，在附近简单吃'},todo:['保存自己持有的 Naʻalapa 票券，14:30 签到、15:00 开骑；每人上限 230 lb，按票券准备着装','核对 Waipiʻo Lookout 开放、能见度与停车；若去，最晚 12:15 离开，不下谷','核对 Waimea Butcher Shop 当天营业，目标 13:35 出发去 Kahua Ranch','补充 Kona Coast Resort 入住手续及取消条款；Hāpuna 只在天气好且能约 17:15 停好车时短停'],
       events:[
-        {time:'07:30',type:'交通',title:'退房，带全部行李出发',text:'今天不再回 Hilo，朝大岛西岸移动。',notes:['行李全部随车；停车时将物品收好，避免外露。','7:30 是目前的出发目标，须按骑马场地址重新核对。']},
-        {time:'09:00 报到 · 目标 09:30',type:'体验',title:'在牧场骑马',text:'骑马运营商和具体位置待定，目标上午场，约中午结束。',notes:['项目时长、报到地点、着装与参加限制待所选运营商确认。','不能仅按“骑马”搜索结果导航，预订后补准确集合点。']},
-        {time:'午餐',type:'餐饮',title:'Honokaʻa 小镇午饭',text:'骑马后在小镇吃午饭，具体餐厅待选。',place:'Honokaa Hawaii',notes:['按实际结束时间挑营业的餐厅。']},
-        {time:'下午',type:'自然',title:'Waipiʻo 观景台',text:'只按观景台短停安排，开放与停车须提前核对。',place:'Waipio Valley Lookout Hawaii',notes:['本行程不包含开车或徒步下谷。','若观景台关闭或时间不合适，直接继续去 Waimea。']},
-        {time:'下午',type:'散步',title:'Waimea 高地，咖啡点心短停',text:'经过高地牧场风景，找个地方坐坐，慢慢去西岸。',place:'Waimea Hawaii Island',notes:['停车点和咖啡店待选，不预设不可变的到访时间。']},
-        {time:'约 17:00',type:'住宿',title:'抵达 Kona Coast Resort',text:'12/30–1/1 两晚已预订。傍晚抵达后入住，晚饭在附近简单解决；到达时间随当天行程与路况调整。',hotel:'kona',place:'Kona Coast Resort 78-6842 Alii Drive Kailua-Kona HI 96740',notes:['16:00 后入住；One bedroom Villa Honu（一卧室别墅）。','预订注明免费自行停车和免费 Wi-Fi。','入住手续与取消条款待补充，1/1 须在 10:00 前退房。']}
+        {time:'10:00 出发 · 约 11:10 抵达',type:'交通',title:'Hilo 退房，经北岸去 Honokaʻa',text:'10:00 从 Hilo Hawaiian Hotel 退房，带上全部行李，估算约 11:10 抵达 Honokaʻa。',place:'Honokaa Hawaii',notes:['今天不再回 Hilo，行李随车，贵重物品妥善收好。','上午不安排骑马；ʻAkaka 瀑布已移至 12/28，本日不重复游览。','到访时间和车程为规划估算，按当天导航调整。']},
+        {time:'约 11:10 后 · 最晚 12:15 离开',type:'自然',title:'Waipiʻo Lookout · 天气好才短停',text:'天气及能见度好时，从 Honokaʻa 单程开约 15–20 分钟到观景台短停；最晚 12:15 离开，继续去 Waimea。',place:'Waipio Valley Lookout Hawaii',optional:true,notes:['只在观景台看景，不开车或徒步下谷。','核对当天开放和停车；能见度差、关闭或时间不够就从 Honokaʻa 直接去 Waimea。']},
+        {time:'约 12:30–13:30',type:'餐饮',title:'Waimea 午饭 · 首选 Butcher Shop',text:'在 Waimea 吃午饭，首选 Waimea Butcher Shop；当天营业与能否及时出餐须核实，未订位。',place:'Waimea Butcher Shop Kamuela Hawaii',notes:['午饭按实际抵达时间调整，目标 13:35 左右出发去牧场。','若未营业或排队较久，在 Waimea 改买简餐，不影响已订骑马签到。']},
+        {time:'13:35 出发 · 14:05–14:15 抵达',type:'交通',title:'开往 Kahua Ranch，停车找签到处',text:'午饭后开往 Kahua Ranch，导航到 59-564 Kohala Mountain Rd，估算 14:05–14:15 抵达并停车。',place:'Kahua Ranch 59-564 Kohala Mountain Road Kamuela HI 96743',notes:['预留停车、步行和找 Naʻalapa 签到处的时间，14:30 办理签到。','按官网指引驶入 Kahua Ranch，Naʻalapa 为右手边第一栋建筑；不要导航到 Hilo 附近的另一家骑马场。']},
+        {time:'14:30 签到',type:'体验',confirmed:true,title:'Naʻalapa Stables · 骑马签到',text:'两位的 1.5 小时短线已订；14:30 在 Kahua Ranch 的 Naʻalapa Stables 签到，15:00 开骑。',place:'Kohala Naalapa Stables Kahua Ranch 59-564 Kohala Mountain Road Kamuela HI 96743',links:[{label:'Kahua Ranch 骑马官方说明',url:'https://www.naalapastables.com/kahua-ranch-adventure.html'}],notes:['每位骑手上限 230 lb；按票券要求准备长裤、包脚鞋及保暖衣物，带水。','携带自己保存的预订凭证，两位骑手一起办理签到。']},
+        {time:'15:00–约 16:30',type:'体验',confirmed:true,title:'Kahua Ranch · 1.5 小时牧场骑马',text:'Naʻalapa Stables 两位短线骑马已订，15:00 开始、约 16:30 结束；骑完直接往 Kona Coast Resort 方向。',place:'Kahua Ranch 59-564 Kohala Mountain Road Kamuela HI 96743',notes:['结束时间按活动实际进度调整；之后不再折返 Honokaʻa 或 ʻAkaka。','Hāpuna 日落不设为必去，以天气、离场时间及当天导航为准。']},
+        {time:'约 17:15 停好车才考虑',type:'自然',title:'Hāpuna 日落 · 有余量再短停',text:'仅在天气好，且骑马结束后导航显示可以约 17:15 停好车时，考虑在 Hāpuna 短停看日落；否则直接去酒店。',place:'Hapuna Beach State Recreation Area Hawaii',optional:true,notes:['这是条件满足才去的可选停靠，不保证有时间、车位或日落景色。','短停会影响后续抵达时间；不为了追日落赶路，酒店入住优先。']},
+        {time:'预计约 18:00–18:15',type:'住宿',title:'抵达 Kona Coast Resort，入住休息',text:'骑完直接去 Kona Coast Resort，预计约 18:00–18:15 抵达，入住后在附近简单吃晚饭。',hotel:'kona',place:'Kona Coast Resort 78-6842 Alii Drive Kailua-Kona HI 96740',notes:['12/30–1/1 两晚已预订，16:00 后可入住；One bedroom Villa Honu（一卧室别墅）。','18:00–18:15 为骑马后直接去酒店的抵达估算；若加 Hāpuna 短停，实际入住时间相应调整。','预订注明免费自行停车和免费 Wi-Fi；具体入住手续与取消条款待补，1/1 须在 10:00 前退房。']}
       ]
     },
     {
