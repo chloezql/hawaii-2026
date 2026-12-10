@@ -2,7 +2,7 @@
    仅 confirmed 标记的项目已预订。补充的公开航班时刻注明来源，与订单确认信息区分。
    公开数据不展示姓名、订单号或原始截图；观鲸电子票链接按用户明确要求提供。 */
 window.TRIP = {
-  updated: '2026-12-09',
+  updated: '2026-12-10',
   flights: [
     {date:'2026-12-23',name:'飞往欧胡',airline:'Alaska Airlines',confirmed:true,cabin:'经济舱',from:'SFO',to:'HNL',depart:'07:20',arrive:'11:10',depZone:'旧金山 PST',arrZone:'檀香山 HST',scheduleSource:'https://public.alaskacargo.com/getmedia/e35baf10-59a4-4cd6-90a0-eda1ce157f62/cargoschedule-202612-all#page=10',note:'按 12/23 航线与 07:20 起飞时间匹配 AS811；11:10 计划抵达，飞行 5 小时 50 分。到达时刻来自 Alaska 官方 12 月时刻表（11/10 版本），以航司后续更新为准。航班号尚未与完整订单核对；行李额度按订单确认。'},
     {date:'2026-12-28',name:'欧胡 → 大岛 · 10:28 计划抵达',airline:'Alaska Airlines',confirmed:true,cabin:'经济舱',from:'HNL',to:'ITO',depart:'09:31',arrive:'10:28',depZone:'檀香山 HST',arrZone:'Hilo HST',note:'机票已预订经济舱；暂按 AS1032 排程，09:31 从 HNL 起飞、10:28 计划抵达 ITO，航班号和到达时间须用订单复核，航站楼及行李额度待补充。两端均为 HST。28 日从 Halepuna 打车去 HNL；大岛租车待订，目标约 11:30 在 ITO 取车，再去 Hilo Hawaiian Hotel 寄存行李。下午先游 ʻAkaka 瀑布并回酒店入住，傍晚视天气自驾到 Maunakea VIS，不上山顶。'},
@@ -107,8 +107,9 @@ window.TRIP = {
     },
     {
       date:'2026-12-29',area:'Hilo',region:'hilo',title:'走进火山留下的风景',english:'A day on another planet.',intro:'火山口、熔岩隧道、一路开向海岸。给火山国家公园留出完整一天。',hotel:'hilo-hawaiian',transport:'全天自驾 · Hilo 往返',route:['Hilo','火山口','Nāhuku','Chain of Craters','Hilo'],tags:['火山国家公园','熔岩海岸'],
-      meals:{breakfast:'酒店或 Hilo 简餐',lunch:'简餐／野餐，提前准备',dinner:'Pineapples · Hilo'},todo:['出发前核对国家公园道路与步道开放状态','核对 Nāhuku 开放情况并准备午餐','核对 Pineapples 营业与用餐安排'],
+      meals:{breakfast:'07:00–07:40 在 Hilo Hawaiian 酒店 Bull Shed 餐厅单点早餐；含早未确认，先按另付费安排',lunch:'简餐／野餐，提前准备',dinner:'Pineapples · Hilo'},todo:['出发前核对国家公园道路与步道开放状态','核对 Nāhuku 开放情况并准备午餐','核对 Pineapples 营业与用餐安排'],
       events:[
+        {time:'07:00–07:40',type:'餐饮',confirmed:false,title:'酒店单点早餐 · Bull Shed',text:'在 Hilo Hawaiian Hotel 内的 Bull Shed 餐厅单点吃早餐，用餐后拿齐当天用品，08:00 左右出发去火山公园。',place:'Hilo Hawaiian Hotel 71 Banyan Drive Hilo Hawaii',links:[{label:'酒店早餐官方说明',url:'https://www.hilohawaiian.com/dine/'}],notes:['官网目前早餐每天 06:00–10:00 供应，本次选择单点，不安排自助餐。','订单截图未注明含早，先按另付费安排；住客 $10 餐饮抵扣的适用方式入住时确认。','早餐为计划安排，尚未订位；07:00–07:40 是我们的用餐时间预算。']},
         {time:'约 08:00',type:'交通',title:'吃完早餐，从 Hilo 出发',text:'带上午餐、水和当天用品，今天以火山国家公园为主。',notes:['路况、天气与园区公告决定当天的实际路线。']},
         {time:'上午',type:'自然',title:'Hawaiʻi Volcanoes National Park',text:'先看火山口景观，具体观景点按当日开放情况选择。',place:'Hawaii Volcanoes National Park',notes:['行程不承诺看到熔岩喷发。','在出发前核对官方道路与步道状态，不进入关闭区域。']},
         {time:'中午',type:'餐饮',title:'简餐或野餐，歇一歇',text:'午餐提前准备，按当天路线找合适的休息点。',notes:['不用为了午饭来回赶路。']},
